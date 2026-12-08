@@ -1,0 +1,85 @@
+.ds-page {
+  --ds-red: #c8102e;
+  --ds-red-dark: #8b0f24;
+  --ds-gold: #d4af37;
+  --ds-ink: #111827;
+  --ds-muted: #64748b;
+  --ds-bg: #f8fafc;
+  font-family: var(--font-body, "Inter", sans-serif);
+  color: var(--ds-ink);
+}
+.ds-breadcrumb { max-width: 1200px; margin: 0 auto; padding: 18px 24px 0; font-size: 13.5px; color: var(--ds-muted); }
+.ds-breadcrumb a { color: var(--ds-muted); text-decoration: none; }
+.ds-breadcrumb a:hover { color: var(--ds-red); }
+.ds-breadcrumb span[aria-current] { color: var(--ds-ink); font-weight: 500; }
+
+.ds-hero { position: relative; isolation: isolate; overflow: hidden; color: #fff; text-align: center; padding: 80px 24px 88px; background: var(--ds-red-dark); }
+.ds-hero__media { position: absolute; inset: 0; z-index: -2; }
+.ds-hero__bg { object-fit: cover; object-position: center 30%; }
+.ds-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(135deg, rgba(139,15,36,.93), rgba(200,16,46,.75) 55%, rgba(7,27,58,.8)); }
+.ds-hero__inner { max-width: 780px; margin: 0 auto; }
+.ds-hero__eyebrow { margin: 0 0 12px; font: 600 12.5px "Poppins", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--ds-gold); }
+.ds-hero h1 { font-family: var(--font-display, "Playfair Display", serif); font-size: clamp(30px, 5vw, 50px); margin: 0 0 14px; }
+.ds-hero__text { margin: 0 auto 26px; font-size: 16.5px; line-height: 1.65; opacity: .96; }
+.ds-hero__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+
+.ds-btn { display: inline-block; padding: 12px 24px; border-radius: 10px; font: 600 14px "Poppins", sans-serif; text-decoration: none; border: 1.5px solid transparent; cursor: pointer; transition: background .2s, color .2s, transform .2s; text-align: center; }
+.ds-btn:hover { transform: translateY(-2px); }
+.ds-btn--light { background: #fff; color: var(--ds-red); border-color: #fff; }
+.ds-btn--light:hover { background: var(--ds-gold); border-color: var(--ds-gold); color: #fff; }
+.ds-btn--ghost { color: #fff; border-color: #fff; background: transparent; }
+.ds-btn--ghost:hover { background: #fff; color: var(--ds-red); }
+.ds-btn--primary { background: var(--ds-red); color: #fff; }
+.ds-btn--primary:hover { background: var(--ds-red-dark); }
+.ds-btn--outline { background: #fff; color: var(--ds-ink); border-color: #e2e8f0; }
+.ds-btn--outline:hover { background: #f1f5f9; }
+.ds-btn--small { padding: 9px 16px; background: var(--ds-bg); color: var(--ds-ink); border-color: #e2e8f0; }
+
+.ds-list-section { max-width: 1200px; margin: 0 auto; padding: 44px 24px 24px; scroll-margin-top: 90px; }
+.ds-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+.ds-filters input, .ds-filters select { padding: 11px 14px; border-radius: 10px; border: 1px solid #e2e8f0; font-size: 14px; background: #fff; }
+.ds-filters input { flex: 1 1 240px; }
+.ds-filters select { min-width: 180px; }
+.ds-filters input:focus-visible, .ds-filters select:focus-visible { outline: 2px solid var(--ds-red); }
+
+.ds-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.ds-card { display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 22px; border-top: 3px solid var(--ds-red); box-shadow: 0 4px 16px rgba(17,24,39,.07); scroll-margin-top: 100px; transition: transform .25s, box-shadow .25s; }
+.ds-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(17,24,39,.12); }
+.ds-card:target { outline: 2px solid var(--ds-gold); }
+.ds-card__top { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.ds-badge { background: rgba(200,16,46,.08); color: var(--ds-red); font: 600 12px "Poppins", sans-serif; padding: 4px 10px; border-radius: 999px; }
+.ds-badge--soft { background: #eef2f7; color: #334155; }
+.ds-badge--gold { background: #fdf4d6; color: #8a6a00; }
+.ds-card__title { font-family: var(--font-display, "Playfair Display", serif); font-size: 18px; margin: 0 0 8px; }
+.ds-card__meta { margin: 0 0 4px; font-size: 13.5px; color: var(--ds-muted); }
+.ds-card__meta--small { font-size: 12.5px; margin-top: 8px; }
+.ds-card__desc { margin: 8px 0; font-size: 13.5px; color: var(--ds-muted); line-height: 1.55; flex-grow: 1; }
+.ds-card__actions { display: flex; gap: 10px; margin-top: auto; padding-top: 14px; }
+.ds-card__actions .ds-btn { flex: 1; padding: 10px 12px; font-size: 13.5px; }
+
+.ds-empty { text-align: center; padding: 56px 16px; color: var(--ds-muted); }
+.ds-empty h3 { margin: 0 0 6px; color: var(--ds-ink); font-family: var(--font-display, serif); }
+
+.ds-section { max-width: 1200px; margin: 0 auto; padding: 40px 24px 64px; }
+.ds-section__head { text-align: center; margin-bottom: 24px; }
+.ds-section__head h2 { font-family: var(--font-display, "Playfair Display", serif); font-size: 28px; margin: 0 0 6px; }
+.ds-section__head p { margin: 0; color: var(--ds-muted); }
+.ds-link-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.ds-link-card { display: flex; flex-direction: column; background: #fff; border-radius: 14px; overflow: hidden; text-decoration: none; color: var(--ds-ink); box-shadow: 0 4px 14px rgba(17,24,39,.07); transition: transform .25s, box-shadow .25s; }
+.ds-link-card:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(17,24,39,.13); }
+.ds-link-card__img { position: relative; height: 140px; background: #e5e7eb; }
+.ds-link-card__img img { object-fit: cover; }
+.ds-link-card__body { padding: 14px 16px 18px; }
+.ds-link-card__body h3 { margin: 0 0 4px; font: 600 16px "Poppins", sans-serif; }
+.ds-link-card__body p { margin: 0; font-size: 13.5px; color: var(--ds-muted); }
+.ds-chips { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 26px 0 0; padding: 0; }
+.ds-chips a { display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #e2e8f0; background: #fff; color: var(--ds-ink); font-size: 13.5px; text-decoration: none; }
+.ds-chips a:hover { border-color: var(--ds-red); color: var(--ds-red); }
+
+@media (max-width: 992px) { .ds-list, .ds-link-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px) {
+  .ds-list, .ds-link-grid { grid-template-columns: 1fr; }
+  .ds-hero { padding: 56px 18px 64px; }
+  .ds-filters select { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .ds-card, .ds-link-card, .ds-btn { transition: none; } }

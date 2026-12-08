@@ -1,0 +1,12 @@
+.aql { padding: 48px 24px; background: #f8fafc; }
+.aql__inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 340px 1fr; gap: 32px; align-items: stretch; }
+.aql__media { position: relative; min-height: 240px; border-radius: 18px; overflow: hidden; background: #e5e7eb; }
+.aql__media img { object-fit: cover; }
+.aql__content h2 { font-family: var(--font-display, "Playfair Display", serif); font-size: 26px; margin: 0 0 18px; color: #111827; }
+.aql__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.aql__grid a { display: flex; flex-direction: column; gap: 3px; height: 100%; padding: 14px 16px; border-radius: 12px; background: #fff; border: 1px solid #e5e7eb; text-decoration: none; color: #111827; transition: transform .2s, box-shadow .2s, border-color .2s; }
+.aql__grid a:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(17,24,39,.09); border-color: #c8102e; }
+.aql__grid strong { font: 600 14.5px "Poppins", sans-serif; color: #c8102e; }
+.aql__grid span { font-size: 13px; color: #64748b; }
+@media (max-width: 992px) { .aql__inner { grid-template-columns: 1fr; } .aql__media { min-height: 200px; } .aql__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .aql__grid { grid-template-columns: 1fr; } }
