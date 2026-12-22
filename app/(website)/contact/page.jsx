@@ -252,6 +252,8 @@ export default function ContactPage() {
                     <option value="Diploma Mechanical Engineering">Diploma Mechanical Engineering</option>
                     <option value="Diploma Civil Engineering">Diploma Civil Engineering</option>
                     <option value="M.Tech Engineering">M.Tech Engineering</option>
+                    <option value="BBA">BBA</option>
+                    <option value="BCA">BCA</option>
                   </select>
                 </div>
                 <div className="form-group">

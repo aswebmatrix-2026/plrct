@@ -118,7 +118,7 @@ const JUMP_LINKS = [
   { href: "/curriculum", label: "Curriculum" },
   { href: "/laboratories", label: "Labs & Projects" },
   { href: "/workshop", label: "Workshops" },
-  { href: "/academics/resources/syllabus", label: "Syllabus" },
+  { href: "/academics/resources/syllabus?program=bca#syllabus-search", label: "Syllabus" },
 ];
 
 const GLANCE = [
@@ -692,7 +692,7 @@ export default function BcaPage() {
               The official scheme, subjects and credits are defined by the affiliating university.
               See the college{" "}
               <Link href="/curriculum">curriculum page</Link> and{" "}
-              <Link href="/academics/resources/syllabus">syllabus documents</Link> for official
+              <Link href="/academics/resources/syllabus?program=bca#syllabus-search">syllabus documents</Link> for official
               details.
             </Notice>
           </div>

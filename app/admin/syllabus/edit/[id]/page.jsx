@@ -6,7 +6,7 @@ import { useRouter, useParams } from "next/navigation";
 import toast from "react-hot-toast"; // ASSUMPTION: swap for your existing toast system if different
 import {
   PROGRAM_OPTIONS,
-  DEPARTMENT_OPTIONS,
+  getDepartmentsForProgram,
   getSemestersForProgram,
   formatFileSize,
 } from "@/constants/syllabus";
@@ -197,7 +197,13 @@ export default function EditSyllabusPage() {
             <select
               id="program"
               value={program}
-              onChange={(e) => { setProgram(e.target.value); setSemester(""); }}
+              onChange={(e) => {
+                const allowed = getDepartmentsForProgram(e.target.value);
+                setProgram(e.target.value);
+                setSemester("");
+                // BBA/BCA have a single department, so pick it automatically.
+                setDepartment(allowed.length === 1 ? allowed[0] : allowed.includes(department) ? department : "");
+              }}
             >
               <option value="">Select program</option>
               {PROGRAM_OPTIONS.map((p) => <option key={p} value={p}>{p}</option>)}
@@ -209,7 +215,7 @@ export default function EditSyllabusPage() {
             <label htmlFor="department">Department <span className="required">*</span></label>
             <select id="department" value={department} onChange={(e) => setDepartment(e.target.value)}>
               <option value="">Select department</option>
-              {DEPARTMENT_OPTIONS.map((d) => <option key={d} value={d}>{d}</option>)}
+              {getDepartmentsForProgram(program).map((d) => <option key={d} value={d}>{d}</option>)}
             </select>
             {errors.department && <span className="syl-field-error">{errors.department}</span>}
           </div>

@@ -76,8 +76,8 @@ export default function Footer() {
               </li>
               <li><a href="/contact">Admission Inquiry</a></li>
               <li><a href="#prospectus">Download Prospectus</a></li>
-              <li><a href="#fees">Fee Structure</a></li>
-              <li><a href="#scholarships">Scholarships</a></li>
+              {/* <li><a href="#fees">Fee Structure</a></li> */}
+              <li><a href="/Admission/scholarships">Scholarships</a></li>
               <li><a href="#calendar">Academic Calendar</a></li>
              
             </ul>

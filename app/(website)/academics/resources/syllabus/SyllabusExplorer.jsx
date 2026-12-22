@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import {
   PROGRAM_OPTIONS,
-  DEPARTMENT_OPTIONS,
+  getDepartmentsForProgram,
   PROGRAM_SHORT_LABELS,
   DEPARTMENT_SHORT_LABELS,
   getSemestersForProgram,
@@ -76,6 +76,11 @@ export default function SyllabusExplorer({ initialItems = [], initialYears = [] 
   useEffect(() => {
     if (semester !== "all" && !semesterOptions.includes(semester)) setSemester("all");
   }, [semesterOptions, semester]);
+
+  // Same for a department that doesn't belong to the chosen program.
+  useEffect(() => {
+    if (department !== "all" && !getDepartmentsForProgram(program).includes(department)) setDepartment("all");
+  }, [program, department]);
 
   const fetchData = useCallback(async () => {
     abortRef.current?.abort();
@@ -158,7 +163,7 @@ export default function SyllabusExplorer({ initialItems = [], initialYears = [] 
         </select>
         <select value={department} onChange={(e) => setDepartment(e.target.value)} aria-label="Filter by department">
           <option value="all">All Departments</option>
-          {DEPARTMENT_OPTIONS.map((d) => <option key={d} value={d}>{DEPARTMENT_SHORT_LABELS[d] || d}</option>)}
+          {getDepartmentsForProgram(program).map((d) => <option key={d} value={d}>{DEPARTMENT_SHORT_LABELS[d] || d}</option>)}
         </select>
         <select value={semester} onChange={(e) => setSemester(e.target.value)} aria-label="Filter by semester">
           <option value="all">All Semesters</option>

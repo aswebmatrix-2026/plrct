@@ -104,6 +104,8 @@ export default function AdminSyllabusPage() {
       btech: items.filter((i) => i.program === "B.Tech Engineering").length,
       diploma: items.filter((i) => i.program === "Diploma Engineering").length,
       mtech: items.filter((i) => i.program === "M.Tech Engineering").length,
+      bba: items.filter((i) => i.program === "BBA").length,
+      bca: items.filter((i) => i.program === "BCA").length,
     };
   }, [items]);
 
@@ -157,6 +159,8 @@ export default function AdminSyllabusPage() {
         <StatCard value={stats.btech} label="B.Tech" />
         <StatCard value={stats.diploma} label="Diploma" />
         <StatCard value={stats.mtech} label="M.Tech" />
+        <StatCard value={stats.bba} label="BBA" />
+        <StatCard value={stats.bca} label="BCA" />
       </div>
 
       <div className="syl-admin__toolbar">

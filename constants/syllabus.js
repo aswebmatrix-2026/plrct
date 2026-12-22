@@ -7,6 +7,8 @@ export const PROGRAM_OPTIONS = [
   "Diploma Engineering",
   "B.Tech Engineering",
   "M.Tech Engineering",
+  "BBA",
+  "BCA",
 ];
 
 export const DEPARTMENT_OPTIONS = [
@@ -19,6 +21,8 @@ export const DEPARTMENT_OPTIONS = [
   "Data Science",
   "Information Technology",
   "Applied Science",
+  "Computer Applications",
+  "Management",
 ];
 
 export const SEMESTER_OPTIONS = [
@@ -39,13 +43,28 @@ export const PROGRAM_SEMESTER_MAP = {
   "Diploma Engineering": SEMESTER_OPTIONS.slice(0, 6),
   "B.Tech Engineering": SEMESTER_OPTIONS.slice(0, 8),
   "M.Tech Engineering": SEMESTER_OPTIONS.slice(0, 4),
+  BBA: SEMESTER_OPTIONS.slice(0, 8),
+  BCA: SEMESTER_OPTIONS.slice(0, 6),
 };
+
+const COURSE_ONLY_DEPARTMENTS = { BBA: ["Management"], BCA: ["Computer Applications"] };
+
+// Departments that make sense for a program. BBA/BCA have exactly one each;
+// engineering programs never list the BBA/BCA departments.
+export function getDepartmentsForProgram(program) {
+  if (COURSE_ONLY_DEPARTMENTS[program]) return COURSE_ONLY_DEPARTMENTS[program];
+  if (!program || program === "all") return DEPARTMENT_OPTIONS;
+  const reserved = Object.values(COURSE_ONLY_DEPARTMENTS).flat();
+  return DEPARTMENT_OPTIONS.filter((d) => !reserved.includes(d));
+}
 
 // Short codes used for stat cards / badges / filter chips.
 export const PROGRAM_SHORT_LABELS = {
   "Diploma Engineering": "Diploma",
   "B.Tech Engineering": "B.Tech",
   "M.Tech Engineering": "M.Tech",
+  BBA: "BBA",
+  BCA: "BCA",
 };
 
 export const DEPARTMENT_SHORT_LABELS = {
@@ -58,6 +77,8 @@ export const DEPARTMENT_SHORT_LABELS = {
   "Data Science": "Data Science",
   "Information Technology": "IT",
   "Applied Science": "Applied Science",
+  "Computer Applications": "Computer Applications",
+  Management: "Management",
 };
 
 export function getSemestersForProgram(program) {
@@ -77,6 +98,8 @@ export const PROGRAM_SLUGS = {
   btech: "B.Tech Engineering",
   diploma: "Diploma Engineering",
   mtech: "M.Tech Engineering",
+  bba: "BBA",
+  bca: "BCA",
 };
 
 export const DEPARTMENT_SLUGS = {
@@ -89,6 +112,8 @@ export const DEPARTMENT_SLUGS = {
   ds: "Data Science",
   it: "Information Technology",
   "applied-science": "Applied Science",
+  "computer-applications": "Computer Applications",
+  management: "Management",
 };
 
 // Accepts either a slug ("btech") or the full label and returns the full label.

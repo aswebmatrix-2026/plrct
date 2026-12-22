@@ -9,9 +9,11 @@ const DEPARTMENTS = [
   "Artificial Intelligence & Machine Learning",
   "Data Science",
   "Information Technology",
+  "Computer Applications",
+  "Management",
 ];
 
-const PROGRAMS = ["B.Tech", "Diploma", "M.Tech"];
+const PROGRAMS = ["B.Tech", "Diploma", "M.Tech", "BBA", "BCA"];
 
 const PlacementSchema = new mongoose.Schema(
   {

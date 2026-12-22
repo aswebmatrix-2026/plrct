@@ -136,7 +136,7 @@ const RELATED = [
   },
   {
     title: "Syllabus",
-    description: "Semester-wise syllabus PDFs for B.Tech, Diploma and M.Tech.",
+    description: "Semester-wise syllabus PDFs for B.Tech, Diploma, M.Tech, BBA and BCA.",
     href: "/academics/resources/syllabus",
   },
   {

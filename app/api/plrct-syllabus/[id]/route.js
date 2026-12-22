@@ -5,6 +5,7 @@ import { authOptions } from "@/lib/authOptions";
 import dbConnect from "@/lib/mongodb";
 import { uploadPdfBuffer, destroyRawFile, validatePdfFile } from "@/lib/pdfStorage";
 import PlrctSyllabus from "@/models/PlrctSyllabus";
+import { getDepartmentsForProgram } from "@/constants/syllabus";
 
 const UPLOAD_FOLDER = "plrct/plrct-syllabus";
 const MAX_PDF_SIZE_MB = Number(process.env.MAX_PDF_SIZE_MB || 10);
@@ -67,6 +68,10 @@ export async function PUT(request, { params }) {
     if (description !== null) update.description = description.toString().trim();
     if (featured !== null) update.featured = featured === "true";
     if (published !== null) update.published = published === "true";
+
+    if (!getDepartmentsForProgram((update.program || existing.program)).includes((update.department || existing.department))) {
+      return NextResponse.json({ success: false, message: "Selected department does not belong to this program." }, { status: 400 });
+    }
 
     const file = formData.get("pdf");
     let uploadedFile = null;

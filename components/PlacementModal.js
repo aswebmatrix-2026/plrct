@@ -5,8 +5,9 @@ import { useState } from "react";
 const DEPARTMENTS = [
   "Computer Science Engineering", "Electrical Engineering", "Mechanical Engineering", "Civil Engineering",
   "Electronics & Communication Engineering", "Artificial Intelligence & Machine Learning", "Data Science", "Information Technology",
+  "Computer Applications", "Management",
 ];
-const PROGRAMS = ["B.Tech", "Diploma", "M.Tech"];
+const PROGRAMS = ["B.Tech", "Diploma", "M.Tech", "BBA", "BCA"];
 
 export default function PlacementModal({ initial, onClose, onSaved }) {
   const [form, setForm] = useState({

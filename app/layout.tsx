@@ -12,6 +12,8 @@ import Navbar from "@/components/Navbar/page.jsx";
 import Footer from "@/components/Footer/page.jsx";
 import ToastProvider from "@/components/ToastProvider";
 import SiteAnimations from "@/components/animations/SiteAnimations";
+import TextJustify from "@/components/TextJustify";
+import HideOnAdmin from "@/components/HideOnAdmin";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -99,11 +101,16 @@ export default function RootLayout({
           }}
         />
 
-        <Navbar />
+        <HideOnAdmin>
+          <Navbar />
+        </HideOnAdmin>
         <main id="main-content">{children}</main>
         <ToastProvider />
         <SiteAnimations />
-        <Footer />
+        <TextJustify />
+        <HideOnAdmin>
+          <Footer />
+        </HideOnAdmin>
       </body>
     </html>
   );

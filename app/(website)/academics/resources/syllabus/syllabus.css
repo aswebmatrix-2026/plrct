@@ -353,3 +353,9 @@
 @media (prefers-reduced-motion: reduce) {
   .syllabus-program-card, .syllabus-dept-card, .syllabus-res-card, .syllabus-card { transition: none; }
 }
+
+/* Five programs: keep the second row centred. */
+.syllabus-programs { display: flex; flex-wrap: wrap; justify-content: center; }
+.syllabus-programs > * { flex: 0 1 calc((100% - 48px) / 3); }
+@media (max-width: 992px) { .syllabus-programs > * { flex-basis: calc((100% - 24px) / 2); } }
+@media (max-width: 700px) { .syllabus-programs > * { flex-basis: 100%; } }

@@ -18,6 +18,8 @@ const COURSES = [
   "Diploma Mechanical Engineering",
   "Diploma Civil Engineering",
   "M.Tech Engineering",
+  "BBA",
+  "BCA",
 ];
 
 export default function InquiriesListPage() {

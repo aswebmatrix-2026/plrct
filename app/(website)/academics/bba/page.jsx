@@ -30,7 +30,7 @@ const LINKS = {
   contact: "/contact",
   academics: "/academics",
   curriculum: "/curriculum",
-  syllabus: "/academics/resources/syllabus",
+  syllabus: "/academics/resources/syllabus?program=bba#syllabus-search",
 };
 
 // VERIFY every href below exists before launch.

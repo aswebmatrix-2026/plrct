@@ -16,14 +16,14 @@ export const dynamic = "force-dynamic";
 const PAGE_URL = `${SITE_URL}/academics/resources/syllabus`;
 
 export const metadata = {
-  title: "Syllabus — B.Tech, Diploma & M.Tech Engineering | Pt. L.R. College of Technology",
+  title: "Syllabus — B.Tech, Diploma, M.Tech, BBA & BCA | Pt. L.R. College of Technology",
   description:
-    "Download the latest B.Tech, Diploma and M.Tech engineering syllabus from Pt. L.R. College of Technology, Faridabad. Semester-wise syllabus for CSE, EE, ME, CE, ECE, Applied Science and more.",
+    "Download the latest B.Tech, Diploma, M.Tech, BBA and BCA syllabus from Pt. L.R. College of Technology, Faridabad. Semester-wise syllabus for CSE, EE, ME, CE, ECE, Applied Science and more.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: "Academic Syllabus — B.Tech, Diploma & M.Tech Engineering",
+    title: "Academic Syllabus — B.Tech, Diploma, M.Tech, BBA & BCA",
     description:
-      "Explore and download semester-wise engineering syllabus for all Pt. L.R. College of Technology programs in Faridabad, Haryana.",
+      "Explore and download semester-wise syllabus for all Pt. L.R. College of Technology programs in Faridabad, Haryana.",
     url: PAGE_URL,
     siteName: COLLEGE_NAME,
     type: "website",
@@ -33,14 +33,14 @@ export const metadata = {
     card: "summary_large_image",
     title: "Academic Syllabus | Pt. L.R. College of Technology",
     description:
-      "Download semester-wise B.Tech, Diploma and M.Tech engineering syllabus from Pt. L.R. College of Technology, Faridabad.",
+      "Download semester-wise B.Tech, Diploma, M.Tech, BBA and BCA syllabus from Pt. L.R. College of Technology, Faridabad.",
   },
 };
 
 const FAQ_ITEMS = [
   {
     q: "Where can I find the Pt. L.R. College of Technology syllabus?",
-    a: "The complete syllabus for all engineering programs is available on this page. Use the program cards or the search and filter tools to find the syllabus for your department and semester.",
+    a: "The complete syllabus for all programs is available on this page. Use the program cards or the search and filter tools to find the syllabus for your department and semester.",
   },
   {
     q: "How can I download the B.Tech syllabus?",
@@ -139,8 +139,8 @@ export default async function SyllabusPage() {
           <p className="syllabus-hero__eyebrow" data-gsap-hero-item>Academics · Resources</p>
           <h1 className="syllabus-hero__heading" data-gsap-hero-item>Academic Syllabus</h1>
           <p className="syllabus-hero__text" data-gsap-hero-item>
-            Explore the latest syllabus and academic curriculum for B.Tech, Diploma and M.Tech
-            engineering programs at {COLLEGE_NAME}, Faridabad.
+            Explore the latest syllabus and academic curriculum for B.Tech, Diploma, M.Tech, BBA and BCA
+            programs at {COLLEGE_NAME}, Faridabad.
           </p>
           <div className="syllabus-hero__actions" data-gsap-hero-item>
             <a href="#syllabus-search" className="syllabus-hero__cta">Explore Syllabus</a>

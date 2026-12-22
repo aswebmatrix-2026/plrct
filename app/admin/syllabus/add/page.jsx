@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import toast from "react-hot-toast"; // ASSUMPTION: swap for your existing toast system if different
 import {
   PROGRAM_OPTIONS,
-  DEPARTMENT_OPTIONS,
+  getDepartmentsForProgram,
   getSemestersForProgram,
   formatFileSize,
 } from "@/constants/syllabus";
@@ -116,7 +116,7 @@ export default function AddSyllabusPage() {
     <div className="syl-form-page">
       <h1 className="syl-form-page__title">Add New Syllabus</h1>
       <p className="syl-form-page__subtitle">
-        Upload a new syllabus document for an engineering program.
+        Upload a new syllabus document for any program.
       </p>
 
       <form className="syl-form-card" onSubmit={handleSubmit} noValidate>
@@ -141,6 +141,9 @@ export default function AddSyllabusPage() {
               onChange={(e) => {
                 setProgram(e.target.value);
                 setSemester("");
+                const allowed = getDepartmentsForProgram(e.target.value);
+                // BBA/BCA have a single department, so pick it automatically.
+                setDepartment(allowed.length === 1 ? allowed[0] : allowed.includes(department) ? department : "");
               }}
             >
               <option value="">Select program</option>
@@ -155,7 +158,7 @@ export default function AddSyllabusPage() {
             <label htmlFor="department">Department <span className="required">*</span></label>
             <select id="department" value={department} onChange={(e) => setDepartment(e.target.value)}>
               <option value="">Select department</option>
-              {DEPARTMENT_OPTIONS.map((d) => (
+              {getDepartmentsForProgram(program).map((d) => (
                 <option key={d} value={d}>{d}</option>
               ))}
             </select>

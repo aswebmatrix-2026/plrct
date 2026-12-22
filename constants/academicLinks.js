@@ -30,6 +30,24 @@ export const PROGRAM_CARDS = [
     pageHref: "/academics/mtech",
     pageLabel: "About M.Tech",
   },
+  {
+    slug: "bba",
+    title: "BBA",
+    text: "Semester-wise Bachelor of Business Administration syllabus.",
+    image: "/images/auditorium.webp",
+    imageAlt: "College auditorium used for management seminars",
+    pageHref: "/academics/bba",
+    pageLabel: "About BBA",
+  },
+  {
+    slug: "bca",
+    title: "BCA",
+    text: "Semester-wise Bachelor of Computer Applications syllabus.",
+    image: "/images/computerlab.webp",
+    imageAlt: "Students working in the computer lab",
+    pageHref: "/academics/bca",
+    pageLabel: "About BCA",
+  },
 ];
 
 export const DEPARTMENT_CARDS = [

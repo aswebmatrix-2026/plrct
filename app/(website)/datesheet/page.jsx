@@ -15,7 +15,7 @@ const PAGE_URL = `${SITE_URL}/datesheet`;
 export const metadata = {
   title: "Exam Datesheet | Pt. L.R. College of Technology, Faridabad",
   description:
-    "Download the latest examination datesheets for B.Tech, Diploma and M.Tech programs at Pt. L.R. College of Technology, Faridabad.",
+    "Download the latest examination datesheets for B.Tech, Diploma, M.Tech, BBA and BCA programs at Pt. L.R. College of Technology, Faridabad.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Exam Datesheet | Pt. L.R. College of Technology",

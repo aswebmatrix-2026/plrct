@@ -4,6 +4,7 @@ import { authOptions } from "@/lib/authOptions";
 import dbConnect from "@/lib/mongodb";
 import { uploadPdfBuffer, destroyRawFile, validatePdfFile } from "@/lib/pdfStorage";
 import PlrctSyllabus from "@/models/PlrctSyllabus";
+import { getDepartmentsForProgram } from "@/constants/syllabus";
 
 const UPLOAD_FOLDER = "plrct/plrct-syllabus";
 const MAX_PDF_SIZE_MB = Number(process.env.MAX_PDF_SIZE_MB || 10);
@@ -87,6 +88,10 @@ export async function POST(request) {
     if (!title || !program || !department || !semester || !academicYear || !syllabusYearRaw || !Number.isInteger(syllabusYear)) {
       return NextResponse.json({ success: false, message: "Please fill in all required fields with valid values." }, { status: 400 });
     }
+    if (!getDepartmentsForProgram(program).includes(department)) {
+      return NextResponse.json({ success: false, message: "Selected department does not belong to this program." }, { status: 400 });
+    }
+
     const checked = await validatePdfFile(file, MAX_PDF_SIZE_MB);
     if (checked.error) {
       return NextResponse.json({ success: false, message: checked.error }, { status: checked.status });
