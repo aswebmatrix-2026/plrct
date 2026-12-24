@@ -26,6 +26,8 @@ const NAV_ITEMS = [
   { href: "/admin/datesheet", label: "Datesheet", icon: CalendarDays },
   { href: "/admin/inquiries", label: "Inquiries", icon: Mail },
   { href: "/admin/gallery", label: "Gallery", icon: Images },
+  { href: "/admin/blog", label: "Blog", icon: BookOpen },
+  { href: "/admin/calendar", label: "Academic Calendar", icon: CalendarDays },
   { href: "/admin/notices", label: "Notices", icon: Bell },
   { href: "/admin/student-applications", label: "Student Applications", icon: Bell },
 ];

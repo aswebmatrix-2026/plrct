@@ -160,7 +160,7 @@ export default function Home() {
     </p>
 
     <h2 className="h2">
-      Fifteen Years of Excellence in Technical Education
+      16+ Years of Excellence in Technical Education
     </h2>
 
     <p className="about__intro">

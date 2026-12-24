@@ -16,7 +16,7 @@ const data = [
     title:
       "Whether students’ co-coordinator and co-coordinating faculty members are appointed by the College and whether the ELCs are functional? Whether the ELCs are representative in character?",
     description:
-      "Pt. L R College of Technology has the Electoral Literacy Club functional with the applied science department. The ELC consist of a coordinator along with four faculties and four students as member respectively.",
+      "Pt. L.R. College of Technology has the Electoral Literacy Club functional with the applied science department. The ELC consists of a coordinator along with four faculties and four students as member respectively.",
   },
   {
     title: "What innovative programmes and initiatives undertaken by the ELCs?",

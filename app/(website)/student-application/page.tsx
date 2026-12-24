@@ -2,7 +2,7 @@ import StudentApplicationForm from "@/components/student-form/StudentApplication
 import "./StudentApplication.css";
 
 export const metadata = {
-  title: "Student I-Card Application | PTLR College",
+  title: "Student I-Card Application | Pt. L.R. College of Technology",
 };
 
 export default function StudentApplicationPage() {

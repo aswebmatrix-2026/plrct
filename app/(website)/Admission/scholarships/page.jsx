@@ -220,7 +220,7 @@ export default function ScholarshipPage() {
               <p className="scholarship-hero-description">
                 A practical guide for students on Institute-Level Verification
                 (ILV), application accuracy, document checks and scholarship
-                eligibility at PT L.R. Group of Institutions, Faridabad.
+                eligibility at Pt. L.R. Group of Institutions, Faridabad.
               </p>
 
               <div className="scholarship-hero-actions">
@@ -579,7 +579,7 @@ export default function ScholarshipPage() {
               <span className="aside-contact-icon" aria-hidden="true">i</span>
               <p>
                 For institution-related queries, contact the relevant office
-                at PT L.R. Group of Institutions.
+                at Pt. L.R. Group of Institutions.
               </p>
             </div>
           </aside>
@@ -597,7 +597,7 @@ export default function ScholarshipPage() {
               </span>
               <h2>
                 Scholarship information at{" "}
-                <span>PT L.R. Group of Institutions</span>
+                <span>Pt. L.R. Group of Institutions</span>
               </h2>
               <p>
                 Students in Faridabad, Haryana, should carefully review the

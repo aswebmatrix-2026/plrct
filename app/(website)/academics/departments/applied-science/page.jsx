@@ -595,7 +595,7 @@ export default function AppliedSciencePage() {
             <div className="link-grid">
               <a href="/academics/btech">B.Tech Programs</a>
               <a href="/academics/departments/me">Mechanical Engineering</a>
-              <a href="/academics/departments/ee">Electronics Engineering</a>
+              <a href="/academics/departments/ee">Electrical Engineering</a>
               <a href="/academics/departments/cse">Computer Science Engineering</a>
               <a href="/academics/departments/applied-science">Applied Science</a>
               <a href="/academics/departments/ce">Civil Engineering</a>

@@ -187,7 +187,7 @@ export default function AdmissionModal({ isOpen, onClose }) {
   </div>
   <div>
     <p className="am-title font-display">
-    <span className="am-title-highlight">  Pt. L.R. College of Engineering and Technology</span>
+    <span className="am-title-highlight">  Pt. L.R. College of Technology</span>
     </p>
     <span className="am-badge">2026 Admissions Open</span>
   </div>

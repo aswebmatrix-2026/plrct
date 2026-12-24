@@ -111,7 +111,7 @@ function IdCardDocument({ data }: { data: IdCardPdfData }) {
         <View style={styles.card}>
           <View style={styles.header}>
             <View style={styles.logo} />
-            <Text style={styles.collegeName}>Pt. L. R. College of Technology</Text>
+            <Text style={styles.collegeName}>Pt. L.R. College of Technology</Text>
           </View>
           <View style={styles.yellowBand} />
 
@@ -166,7 +166,7 @@ function IdCardDocument({ data }: { data: IdCardPdfData }) {
           </View>
 
           <View style={styles.yellowSeparator} />
-          <Text style={styles.footer}>Pt. L. R. College of Technology</Text>
+          <Text style={styles.footer}>Pt. L.R. College of Technology</Text>
         </View>
       </Page>
     </Document>

@@ -8,7 +8,7 @@ import Image from "next/image";
 export const metadata = {
   title: "M.Tech Engineering Faridabad | Pt. L.R. College of Technology AICTE Approved Postgraduate College",
   description:
-    "AICTE approved M.Tech admission at Pt. L.R. College of Technology, Faridabad. Postgraduate engineering programs in Computer Science, Mechanical, Civil, Electrical and ECE with research labs, faculty-guided thesis work and industry collaboration. Serving Faridabad and Haryana.",
+    "AICTE approved M.Tech admission at Pt. L.R. College of Technology, Faridabad. Postgraduate engineering programs in Computer Science, Mechanical, Electrical and Civil (Structural Engineering) with research labs, faculty-guided thesis work and industry collaboration. Serving Faridabad and Haryana.",
   alternates: {
     canonical: "https://ptlrct.com/academics/mtech",
   },
@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is M.Tech at Pt. L.R. College of Technology?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "M.Tech at Pt. L.R. College of Technology is a two-year, AICTE approved postgraduate engineering degree in Faridabad focused on advanced coursework, research methodology and a faculty-guided thesis across Computer Science, Mechanical, Civil, Electrical and Electronics & Communication specializations.",
+        text: "M.Tech at Pt. L.R. College of Technology is a two-year, AICTE approved postgraduate engineering degree in Faridabad focused on advanced coursework, research methodology and a faculty-guided thesis across Computer Science, Mechanical, Electrical and Civil (Structural Engineering) specializations.",
       },
     },
     {
@@ -68,7 +68,7 @@ const faqSchema = {
       name: "Does Pt. L.R. College of Technology offer M.Tech?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Pt. L.R. College of Technology offers AICTE approved M.Tech programs across five engineering specializations, combining research laboratories, faculty mentorship and industry collaboration for postgraduate engineering study in Faridabad, Haryana.",
+        text: "Yes, Pt. L.R. College of Technology offers AICTE approved M.Tech programs across four engineering specializations, combining research laboratories, faculty mentorship and industry collaboration for postgraduate engineering study in Faridabad, Haryana.",
       },
     },
     {
@@ -100,7 +100,7 @@ const faqSchema = {
       name: "Which M.Tech specializations does Pt. L.R. College of Technology offer?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Pt. L.R. College of Technology offers M.Tech specializations in Computer Science Engineering, Electrical Engineering, Mechanical Engineering, Civil Engineering, and Electronics & Communication Engineering.",
+        text: "Pt. L.R. College of Technology offers M.Tech specializations in Computer Science Engineering, Electrical Engineering, Mechanical Engineering and Civil (Structural) Engineering.",
       },
     },
     {
@@ -158,8 +158,7 @@ const eduOrgSchema = {
       "M.Tech Computer Science Engineering",
       "M.Tech Electrical Engineering",
       "M.Tech Mechanical Engineering",
-      "M.Tech Civil Engineering",
-      "M.Tech Electronics & Communication Engineering",
+      "M.Tech Structural Engineering (Civil)",
     ].map((name) => ({ "@type": "Course", name })),
   },
 };
@@ -230,7 +229,7 @@ export default function MTechPage() {
                 </p>
                 <div className="mtech-hero__cta">
                   <a href="/Admission/admission-process" className="btn btn--primary">
-                    Enquiry Now
+                    Enquire Now
                   </a>
                   <a href="/downloads/Pt. L.R. College of Technology-prospectus.pdf" className="btn btn--ghost">
                     Download Prospectus
@@ -266,7 +265,7 @@ export default function MTechPage() {
               engineering degree designed for graduate engineers who want to move from applying
               known techniques to developing new ones. Where a B.Tech builds broad engineering
               competence, the M.Tech program at Pt. L.R. College of Technology narrows focus toward a single discipline —
-              Computer Science, Mechanical, Civil, Electrical or Electronics &amp; Communication
+              Computer Science, Mechanical, Electrical or Civil (Structural)
               Engineering — and trains students to conduct independent, faculty-guided research
               within it.
             </p>
@@ -299,8 +298,8 @@ export default function MTechPage() {
                   d: "Specialization-specific research labs and an advanced computing lab equipped for postgraduate-level experimentation.",
                 },
                 {
-                  t: "Five M.Tech Specializations",
-                  d: "Computer Science, Electrical, Mechanical, Civil and Electronics & Communication Engineering — depth in the discipline that matters to you.",
+                  t: "Four M.Tech Specializations",
+                  d: "Computer Science, Electrical, Mechanical and Civil (Structural) Engineering — depth in the discipline that matters to you.",
                 },
                 {
                   t: "Structured Dissertation Process",
@@ -358,18 +357,10 @@ export default function MTechPage() {
                 </p>
               </article>
               <article className="dept-card">
-                <h3>Civil Engineering</h3>
+                <h3>Civil Engineering (Structural Engineering)</h3>
                 <p>
-                  Advanced study and dissertation work in structural engineering, geotechnical
-                  analysis or environmental engineering, suited to postgraduate civil engineers
+                  Advanced study and dissertation work in structural engineering, suited to postgraduate civil engineers
                   across the region.
-                </p>
-              </article>
-              <article className="dept-card">
-                <h3>Electronics &amp; Communication Engineering</h3>
-                <p>
-                  Research-level coursework in embedded systems, VLSI design and communication
-                  networks, supported by specialized electronics research facilities.
                 </p>
               </article>
             </div>
@@ -555,7 +546,6 @@ export default function MTechPage() {
               <a href="/laboratories">Laboratories</a>
               <a href="/curriculum">Curriculum</a>
               <a href="/academics/departments/cse">Computer Science Department</a>
-              <a href="/academics/departments/ece">Electronics &amp; Communication Department</a>
               <a href="/Admission/admission-process">Admissions</a>
             </div>
           </div>
@@ -577,8 +567,8 @@ export default function MTechPage() {
               <details className="faq-item">
                 <summary>Does Pt. L.R. College of Technology offer M.Tech?</summary>
                 <p>
-                  Yes, across five specializations: Computer Science, Electrical, Mechanical,
-                  Civil, and Electronics &amp; Communication Engineering.
+                  Yes, across four specializations: Computer Science, Electrical, Mechanical
+                  and Civil (Structural) Engineering.
                 </p>
               </details>
               <details className="faq-item">
@@ -606,8 +596,8 @@ export default function MTechPage() {
               <details className="faq-item">
                 <summary>Which M.Tech specializations are available?</summary>
                 <p>
-                  Computer Science, Electrical, Mechanical, Civil, and Electronics &amp;
-                  Communication Engineering.
+                  Computer Science, Electrical, Mechanical and Civil (Structural)
+                  Engineering.
                 </p>
               </details>
               <details className="faq-item">
@@ -651,13 +641,13 @@ export default function MTechPage() {
               <p className="eyebrow eyebrow--light">ADMISSIONS OPEN</p>
               <h2>Begin your postgraduate research journey at Pt. L.R. College of Technology</h2>
               <p>
-                Seats for the upcoming academic year are limited across all five M.Tech
-                specializations. Enquiry Now or download the prospectus to learn more.
+                Seats for the upcoming academic year are limited across all four M.Tech
+                specializations. Enquire now or download the prospectus to learn more.
               </p>
             </div>
             <div className="final-cta__actions">
               <a href="/Admission/admission-process" className="btn btn--gold">
-                Enquiry Now
+                Enquire Now
               </a>
               <a href="/downloads/Pt. L.R. College of Technology-prospectus.pdf" className="btn btn--outline-light">
                 Download Prospectus

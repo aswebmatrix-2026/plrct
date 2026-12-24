@@ -1,5 +1,16 @@
 export const PROGRAMS = [
   {
+    id: 'mtech',
+    name: 'M.Tech Engineering',
+    duration: '2 Years',
+    eligibility: 'B.Tech / B.E. in the relevant discipline',
+    outcomes: 'R&D, academia, PSU & senior engineering roles',
+    demand: 'Growing',
+    departments: ['CSE', 'EE', 'ME', 'Civil (Structural)'],
+    href: '#mtech',
+    icon: 'research',
+  },
+  {
     id: 'btech',
     name: 'B.Tech Engineering',
     duration: '4 Years',
@@ -20,17 +31,6 @@ export const PROGRAMS = [
     departments: ['CSE', 'EE', 'ME', 'CE', 'ECE', 'IT'],
     href: '#diploma',
     icon: 'diploma',
-  },
-  {
-    id: 'mtech',
-    name: 'M.Tech Engineering',
-    duration: '2 Years',
-    eligibility: 'B.Tech / B.E. in the relevant discipline',
-    outcomes: 'R&D, academia, PSU & senior engineering roles',
-    demand: 'Growing',
-    departments: ['CSE', 'EE', 'ME', 'CE', 'ECE'],
-    href: '#mtech',
-    icon: 'research',
   },
 ];
 
@@ -82,10 +82,10 @@ export const DEPARTMENTS = [
     name: 'Civil Engineering',
     tags: ['Structural Engineering', 'Construction', 'Transportation', 'Surveying', 'Environmental Engineering'],
     description:
-      "Civil Engineering at Pt. L.R. College of Technology prepares students to plan, design and build the infrastructure a growing NCR region depends on. The curriculum runs through structural analysis, construction technology, surveying, transportation engineering and environmental engineering, with laboratory and field components in each — soil and material testing, surveying instrument practice, and structural modelling using current design software. Site visits to active construction projects, road works and infrastructure sites around Faridabad and the wider NCR are built into the programme, so students see structural and construction principles applied at full scale rather than only in scaled lab models. The department emphasises both traditional structural design and the environmental and transportation planning skills that Indian cities increasingly demand as urban infrastructure expands. Career opportunities include structural engineer, site/construction engineer, transportation planner, surveyor, environmental engineer and roles with construction firms, infrastructure developers, government public-works departments and urban planning bodies. Government and PSU opportunities are significant for civil graduates, with regular recruitment through state PWDs, municipal corporations and infrastructure PSUs, supported by the department's exam-preparation guidance. Higher education pathways include M.Tech in Structural, Transportation or Environmental Engineering, and civil graduates who clear GATE often move into PSU or research roles. With Delhi NCR in a sustained infrastructure and urban-development phase — metro expansion, highway corridors and housing projects — demand for civil engineers in the region remains steady, and Pt. L.R. College of Technology's location within this belt gives students direct access to live projects and site-based internships throughout their degree.",
+      "Civil Engineering at Pt. L.R. College of Technology prepares students to plan, design and build the infrastructure a growing NCR region depends on. The curriculum runs through structural analysis, construction technology, surveying, transportation engineering and environmental engineering, with laboratory and field components in each — soil and material testing, surveying instrument practice, and structural modelling using current design software. Site visits to active construction projects, road works and infrastructure sites around Faridabad and the wider NCR are built into the programme, so students see structural and construction principles applied at full scale rather than only in scaled lab models. The department emphasises both traditional structural design and the environmental and transportation planning skills that Indian cities increasingly demand as urban infrastructure expands. Career opportunities include structural engineer, site/construction engineer, transportation planner, surveyor, environmental engineer and roles with construction firms, infrastructure developers, government public-works departments and urban planning bodies. Government and PSU opportunities are significant for civil graduates, with regular recruitment through state PWDs, municipal corporations and infrastructure PSUs, supported by the department's exam-preparation guidance. Higher education pathways include M.Tech in Structural Engineering, and civil graduates who clear GATE often move into PSU or research roles. With Delhi NCR in a sustained infrastructure and urban-development phase — metro expansion, highway corridors and housing projects — demand for civil engineers in the region remains steady, and Pt. L.R. College of Technology's location within this belt gives students direct access to live projects and site-based internships throughout their degree.",
     facts: [
       ['Career opportunities', 'Structural engineer, construction/site engineer, transportation planner, environmental engineer'],
-      ['Higher education', 'M.Tech in Structural, Transportation or Environmental Engineering; GATE-based PSU routes'],
+      ['Higher education', 'M.Tech in Structural Engineering; GATE-based PSU routes'],
       ['Industry demand', 'High — NCR infrastructure, metro and highway expansion'],
       ['Salary prospects', 'Competitive, with strong government and PSU recruitment'],
     ],
@@ -96,10 +96,10 @@ export const DEPARTMENTS = [
     name: 'Electronics & Communication Engineering',
     tags: ['Embedded Systems', 'IoT', 'VLSI', 'Communication Systems', 'Automation'],
     description:
-      "Electronics & Communication Engineering sits at the intersection of hardware and connectivity, and Pt. L.R. College of Technology's ECE programme is built to keep both sides strong. Students move through analog and digital electronics, signals and communication systems, then specialise in embedded systems, IoT and VLSI design — the three areas driving most current demand in the electronics industry. Lab work includes building and programming embedded boards, prototyping IoT devices, and working with VLSI design tools, so graduates leave with demonstrable hardware projects rather than only circuit theory. The embedded systems and IoT labs are the department's busiest spaces, where student teams build connected devices and automation prototypes that regularly form the basis of final-year projects and startup ideas incubated through the college's innovation cell. Career opportunities include embedded systems engineer, IoT developer, VLSI design engineer, communication systems engineer, and automation engineer, with employers spanning telecom, semiconductor, consumer electronics and industrial automation companies across the NCR and beyond. The branch also feeds strongly into government and PSU recruitment in telecom and electronics-manufacturing organisations, alongside private-sector opportunities in India's expanding semiconductor and electronics-design ecosystem. Students aiming for deeper specialisation can pursue M.Tech in VLSI Design, Embedded Systems or Communication Engineering, or pursue GATE-based admission to premier institutes. As India's electronics manufacturing and design sector expands under national policy support, ECE graduates from Pt. L.R. College of Technology are positioned to enter a field with rising demand for both hardware design and connected-systems expertise, backed by placement support tuned specifically to embedded and VLSI interview processes.",
+      "Electronics & Communication Engineering sits at the intersection of hardware and connectivity, and Pt. L.R. College of Technology's ECE programme is built to keep both sides strong. Students move through analog and digital electronics, signals and communication systems, then specialise in embedded systems, IoT and VLSI design — the three areas driving most current demand in the electronics industry. Lab work includes building and programming embedded boards, prototyping IoT devices, and working with VLSI design tools, so graduates leave with demonstrable hardware projects rather than only circuit theory. The embedded systems and IoT labs are the department's busiest spaces, where student teams build connected devices and automation prototypes that regularly form the basis of final-year projects and startup ideas incubated through the college's innovation cell. Career opportunities include embedded systems engineer, IoT developer, VLSI design engineer, communication systems engineer, and automation engineer, with employers spanning telecom, semiconductor, consumer electronics and industrial automation companies across the NCR and beyond. The branch also feeds strongly into government and PSU recruitment in telecom and electronics-manufacturing organisations, alongside private-sector opportunities in India's expanding semiconductor and electronics-design ecosystem. Students aiming for deeper specialisation can pursue higher studies in VLSI Design, Embedded Systems or Communication Engineering, or pursue GATE-based admission to premier institutes. As India's electronics manufacturing and design sector expands under national policy support, ECE graduates from Pt. L.R. College of Technology are positioned to enter a field with rising demand for both hardware design and connected-systems expertise, backed by placement support tuned specifically to embedded and VLSI interview processes.",
     facts: [
       ['Career opportunities', 'Embedded systems engineer, IoT developer, VLSI design engineer, communication systems engineer'],
-      ['Higher education', 'M.Tech in VLSI Design, Embedded Systems or Communication Engineering'],
+      ['Higher education', 'Higher studies in VLSI Design, Embedded Systems or Communication Engineering'],
       ['Industry demand', 'Rising — telecom, semiconductor and industrial automation sectors'],
       ['Salary prospects', 'Competitive, especially in VLSI, embedded and telecom roles'],
     ],
@@ -177,7 +177,7 @@ export const ADMISSION_NOTES = [
 ];
 
 export const FAQS = [
-  { q: 'Which engineering branches are available at Pt. L.R. College of Technology?', a: 'Pt. L.R. College of Technology offers B.Tech and Diploma programmes in Computer Science, Electrical, Mechanical, Civil and Electronics & Communication Engineering, with B.Tech additionally covering AI & ML, Data Science and Information Technology, plus M.Tech specialisations across the core branches.' },
+  { q: 'Which engineering branches are available at Pt. L.R. College of Technology?', a: 'Pt. L.R. College of Technology offers B.Tech and Diploma programmes in Computer Science, Electrical, Mechanical, Civil and Electronics & Communication Engineering, with B.Tech additionally covering AI & ML, Data Science and Information Technology, plus M.Tech specialisations in Computer Science, Electrical, Mechanical and Civil (Structural Engineering).' },
   { q: 'What is the eligibility for B.Tech admission?', a: 'Candidates need 10+2 with Physics, Chemistry and Mathematics, meeting the minimum aggregate percentage set for the relevant admission cycle, along with a valid entrance score where applicable.' },
   { q: 'What is the eligibility for Diploma Engineering?', a: 'A pass in Class 10 with Science and Mathematics is the standard eligibility for the 3-year Diploma Engineering programmes.' },
   { q: 'What is the eligibility for M.Tech admission?', a: 'Candidates need a B.Tech or B.E. degree in the relevant engineering discipline, typically with a valid GATE score or as per current admission norms.' },
@@ -192,10 +192,10 @@ export const FAQS = [
 ];
 
 export const AEO_BLOCKS = [
-  { q: 'What courses does Pt. L.R. College of Technology offer?', a: 'Pt. L.R. College of Technology offers B.Tech (4 years), Diploma Engineering (3 years) and M.Tech (2 years) across Computer Science, Electrical, Mechanical, Civil, Electronics & Communication, AI & ML, Data Science and IT.' },
+  { q: 'What courses does Pt. L.R. College of Technology offer?', a: 'Pt. L.R. College of Technology offers B.Tech (4 years), Diploma Engineering (3 years) and M.Tech (2 years). M.Tech is offered in Computer Science, Electrical, Mechanical and Civil (Structural Engineering).' },
   { q: 'Is Pt. L.R. College of Technology AICTE approved?', a: 'Yes. Pt. L.R. College of Technology is an AICTE-approved engineering college offering degree and diploma programmes.' },
   { q: 'What is the admission process?', a: 'Admission follows four steps: online application, document verification, counseling, and admission confirmation.' },
-  { q: 'Which engineering branches are available?', a: 'CSE, Electrical, Mechanical, Civil, ECE, AI & ML, Data Science and IT are available across B.Tech, Diploma and M.Tech.' },
-  { q: 'Does Pt. L.R. College of Technology offer M.Tech?', a: 'Yes, Pt. L.R. College of Technology offers 2-year M.Tech programmes in CSE, Electrical, Mechanical, Civil and ECE with research and thesis components.' },
+  { q: 'Which engineering branches are available?', a: 'CSE, Electrical, Mechanical, Civil, ECE, AI & ML, Data Science and IT are available across B.Tech and Diploma. M.Tech is offered in CSE, Electrical, Mechanical and Civil (Structural Engineering).' },
+  { q: 'Does Pt. L.R. College of Technology offer M.Tech?', a: 'Yes, Pt. L.R. College of Technology offers 2-year M.Tech programmes in CSE, Electrical, Mechanical and Civil (Structural Engineering) with research and thesis components.' },
   { q: 'What are the placement opportunities?', a: 'Pt. L.R. College of Technology runs a dedicated placement cell offering training, internships and recruiter drives with manufacturing, IT and infrastructure companies across Delhi NCR.' },
 ];

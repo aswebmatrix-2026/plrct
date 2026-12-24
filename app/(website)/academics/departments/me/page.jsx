@@ -388,7 +388,7 @@ export default function MEPage() {
               />
               <ImgCard
                 src="/images/Engineering Workshop Training Session.png"
-                alt="Students working on equipment in the Mechanical Engineering laboratorys"
+                alt="Students working on equipment in the Mechanical Engineering laboratories"
               />
               <ImgCard
                 src="/images/student.webp"
@@ -529,7 +529,7 @@ export default function MEPage() {
             <div className="link-grid">
               <a href="/academics/btech">B.Tech Programs</a>
               <a href="/academics/departments/me">Mechanical Engineering</a>
-              <a href="/academics/departments/ee">Electronics Engineering</a>
+              <a href="/academics/departments/ee">Electrical Engineering</a>
               <a href="/academics/departments/cse">Computer Science Engineering</a>
               <a href="/academics/departments/applied-science">Applied Science</a>
               <a href="/academics/departments/ce">Civil Engineering</a>

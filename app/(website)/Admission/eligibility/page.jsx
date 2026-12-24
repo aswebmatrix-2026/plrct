@@ -82,9 +82,9 @@ const highlights = [
 ];
 
 export const metadata = {
-  title: "Institution | PT L.R. Group of Institutions, Faridabad",
+  title: "Institution | Pt. L.R. Group of Institutions, Faridabad",
   description:
-    "Discover PT L.R. Group of Institutions, Faridabad, its academic programmes, educational approach and admission opportunities.",
+    "Discover Pt. L.R. Group of Institutions, Faridabad, its academic programmes, educational approach and admission opportunities.",
   alternates: {
     canonical: "/institution",
   },
@@ -107,7 +107,7 @@ export default function InstitutionPage() {
           </h1>
 
           <p>
-            Welcome to PT L.R. Group of Institutions, Faridabad — a place
+            Welcome to Pt. L.R. Group of Institutions, Faridabad — a place
             to explore educational opportunities, develop new skills and
             prepare for the next step in your academic journey.
           </p>
@@ -130,12 +130,12 @@ export default function InstitutionPage() {
 
           <div className="institution-hero__caption">
             <span className="institution-hero__caption-line" />
-            <span>PT L.R. GROUP OF INSTITUTIONS · FARIDABAD</span>
+            <span>Pt. L.R. GROUP OF INSTITUTIONS · FARIDABAD</span>
           </div>
         </div>
 
         <div className="institution-hero__seal" aria-hidden="true">
-          <span>PT L.R.</span>
+          <span>Pt. L.R.</span>
           <span className="institution-hero__seal-star">✳</span>
           <span>EDUCATION</span>
         </div>
@@ -160,7 +160,7 @@ export default function InstitutionPage() {
           </p>
 
           <p>
-            PT L.R. Group of Institutions welcomes students who aspire to
+            Pt. L.R. Group of Institutions welcomes students who aspire to
             build careers in engineering, technology, management and
             computer applications. Our aim is to help students understand
             their academic options and take informed steps towards their
@@ -202,7 +202,7 @@ export default function InstitutionPage() {
           </p>
 
           <Link href="/About/overview" className="institution-btn institution-btn--white">
-            Why Choose PT L.R.? <span aria-hidden="true">↗</span>
+            Why Choose Pt. L.R.? <span aria-hidden="true">↗</span>
           </Link>
         </div>
       </section>
@@ -271,7 +271,7 @@ export default function InstitutionPage() {
         <div className="institution-section institution-highlights__inner">
           <div className="institution-highlights__heading">
             <span className="institution-eyebrow institution-eyebrow--light">
-              THE PT L.R. APPROACH
+              THE Pt. L.R. APPROACH
             </span>
 
             <h2>

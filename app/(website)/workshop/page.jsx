@@ -95,7 +95,7 @@ const WORKSHOPS = [
 /** Departments (routes taken from the existing B.Tech page links). */
 const DEPARTMENTS = [
   { id: "me", name: "Mechanical Engineering", href: "/academics/departments/me" },
-  { id: "ee", name: "Electronics Engineering", href: "/academics/departments/ee" },
+  { id: "ee", name: "Electrical Engineering", href: "/academics/departments/ee" },
   { id: "cse", name: "Computer Science Engineering", href: "/academics/departments/cse" },
   { id: "ce", name: "Civil Engineering", href: "/academics/departments/ce" },
   { id: "applied-science", name: "Applied Science", href: "/academics/departments/applied-science" },
@@ -508,7 +508,7 @@ export default function WorkshopsPage() {
                   View Laboratories
                 </a>
                 <a className="ws-text-link" href="/academics/departments/ee">
-                  Electronics Engineering
+                  Electrical Engineering
                 </a>
               </div>
             </div>

@@ -385,7 +385,7 @@ const RELATED_LINKS = [
   { href: "/academics/btech", label: "B.Tech Programs" },
   { href: "/academics/mtech", label: "M.Tech Program" },
   { href: "/academics/departments/cse", label: "Computer Science Engineering" },
-  { href: "/academics/departments/ee", label: "Electronics Engineering" },
+  { href: "/academics/departments/ee", label: "Electrical Engineering" },
   { href: "/academics/departments/applied-science", label: "Applied Science" },
   { href: "/academics/departments/ce", label: "Civil Engineering" },
   { href: "/laboratories", label: "Laboratories" },

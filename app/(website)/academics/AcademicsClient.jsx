@@ -225,7 +225,7 @@ export default function AcademicsClient() {
                 and senior engineering careers.
               </p>
               <ul>
-                <li>Specialisations in CSE, Electrical, Mechanical, Civil and ECE</li>
+                <li>Specialisations in CSE, Electrical, Mechanical and Civil (Structural Engineering)</li>
                 <li>Thesis and dissertation work under dedicated faculty guidance</li>
                 <li>Industry-collaborated research and innovation projects</li>
                 <li>Pathways into PSU, R&amp;D and academic careers, plus international higher study</li>

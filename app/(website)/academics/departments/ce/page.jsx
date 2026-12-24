@@ -133,7 +133,7 @@ const faqSchema = {
       name: "Can students pursue M.Tech after graduation?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, graduates can pursue M.Tech in structural, geotechnical, transportation or environmental engineering, along with MBA, Ph.D., GATE-based opportunities and professional certifications.",
+        text: "Yes, graduates can pursue M.Tech in Structural Engineering, along with MBA, Ph.D., GATE-based opportunities and professional certifications.",
       },
     },
   ],
@@ -649,7 +649,7 @@ export default function CEPage() {
             <div className="link-grid">
               <a href="/academics/btech">B.Tech Programs</a>
               <a href="/academics/departments/me">Mechanical Engineering</a>
-              <a href="/academics/departments/ee">Electronics Engineering</a>
+              <a href="/academics/departments/ee">Electrical Engineering</a>
               <a href="/academics/departments/cse">Computer Science Engineering</a>
               <a href="/academics/departments/applied-science">Applied Science</a>
               <a href="/academics/departments/ce">Civil Engineering</a>
@@ -725,7 +725,7 @@ export default function CEPage() {
               </details>
               <details className="faq-item">
                 <summary>Can students pursue M.Tech after graduation?</summary>
-                <p>Yes, through Pt. L.R. College of Technology's M.Tech program in structural, geotechnical, transportation or environmental engineering, or external postgraduate programs.</p>
+                <p>Yes, through Pt. L.R. College of Technology's M.Tech program in Structural Engineering, or external postgraduate programs.</p>
               </details>
             </div>
           </div>

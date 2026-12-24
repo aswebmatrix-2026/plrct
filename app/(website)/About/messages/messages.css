@@ -1,164 +1,24 @@
-/* =============================================================================
-   messages.css — signature element: alternating editorial spread with a
-   large pull-quote and a cursive "signature" line. Distinct from the
-   grid/ledger patterns used on Infrastructure and Overview.
-   ============================================================================= */
-
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital@1&display=swap');
-
-.ptlrct-messages-hero {
-  background: var(--ptlrct-light-gray);
-  text-align: center;
-  padding: clamp(3rem, 8vw, 4.5rem) clamp(1.25rem, 5vw, 3rem) !important;
-}
-.ptlrct-messages-hero__inner { max-width: 700px; margin: 0 auto; }
-.ptlrct-messages-hero h1 {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: clamp(1.9rem, 4.2vw, 2.8rem);
-  color: var(--ptlrct-ink);
-  margin: 0 0 0.75rem;
-}
-.ptlrct-messages-hero p { color: var(--ptlrct-slate); margin: 0; }
-
-.ptlrct-message-block { padding-top: clamp(3rem, 6vw, 4.5rem) !important; padding-bottom: clamp(3rem, 6vw, 4.5rem) !important; }
-.ptlrct-message-block:nth-of-type(odd) { background: var(--ptlrct-white); }
-
-.ptlrct-message-block__grid {
-  display: grid;
-  grid-template-columns: 260px 1fr;
-  gap: clamp(2rem, 5vw, 4rem);
-  align-items: start;
-}
-.ptlrct-message-block.is-reversed .ptlrct-message-block__grid { direction: rtl; }
-.ptlrct-message-block.is-reversed .ptlrct-message-block__grid > * { direction: ltr; }
-
-.ptlrct-message-portrait { text-align: center; }
-.ptlrct-message-portrait__frame {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  border-radius: var(--radius-card);
-  background: linear-gradient(150deg, var(--ptlrct-ink), #3a0f1c);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: var(--shadow-elevated);
-  position: relative;
-  overflow: hidden;
-}
-.ptlrct-message-portrait__frame::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border: 1px solid rgba(212, 175, 55, 0.35);
-  border-radius: inherit;
-  margin: 10px;
-}
-.ptlrct-message-portrait__frame span {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 2.75rem;
-  color: var(--ptlrct-gold-soft);
-}
-.ptlrct-message-portrait__role {
-  font-family: var(--font-nav);
-  font-weight: 600;
-  font-size: 0.85rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--ptlrct-red);
-  margin: 1rem 0 0;
-}
-
-.ptlrct-message-content blockquote {
-  font-family: var(--font-heading);
-  font-style: italic;
-  font-weight: 600;
-  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
-  color: var(--ptlrct-ink);
-  line-height: 1.5;
-  margin: 0 0 1.5rem;
-  padding-left: 1.25rem;
-  border-left: 3px solid var(--ptlrct-gold);
-}
-.ptlrct-message-content p {
-  font-size: 0.94rem;
-  line-height: 1.75;
-  color: var(--ptlrct-slate);
-  margin: 0 0 1rem;
-  max-width: 68ch;
-}
-.ptlrct-message-content p strong { color: var(--ptlrct-charcoal); }
-
-.ptlrct-message-signature {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 1.4rem !important;
-  color: var(--ptlrct-ink) !important;
-  margin-top: 1.75rem !important;
-  border-top: 1px solid var(--ptlrct-hairline);
-  padding-top: 1rem;
-  display: inline-block;
-}
-
-@media (max-width: 780px) {
-  .ptlrct-message-block__grid,
-  .ptlrct-message-block.is-reversed .ptlrct-message-block__grid { grid-template-columns: 1fr; direction: ltr; }
-  .ptlrct-message-portrait { max-width: 220px; margin: 0 auto; }
-}
-
-/* ---- Leadership values ---- */
-.ptlrct-messages-values { background: var(--ptlrct-ink); }
-.ptlrct-messages-values .ptlrct-eyebrow { color: var(--ptlrct-gold-soft); }
-.ptlrct-messages-values .ptlrct-section-title { color: var(--ptlrct-white); }
-.ptlrct-messages-values__grid {
-  margin-top: 2.25rem;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
-}
-.ptlrct-messages-value {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 16px;
-  padding: 1.5rem;
-}
-.ptlrct-messages-value h3 {
-  font-family: var(--font-nav);
-  font-weight: 600;
-  color: var(--ptlrct-gold-soft);
-  font-size: 0.98rem;
-  margin: 0 0 0.5rem;
-}
-.ptlrct-messages-value p {
-  color: rgba(255, 255, 255, 0.68);
-  font-size: 0.85rem;
-  line-height: 1.6;
-  margin: 0;
-}
-
-@media (max-width: 900px) {
-  .ptlrct-messages-values__grid { grid-template-columns: repeat(2, 1fr); }
-}
-
-.ptlrct-message-portrait__frame {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  border-radius: var(--radius-card);
-  background: var(--ptlrct-light-gray);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: var(--shadow-elevated);
-  position: relative;
-  overflow: hidden;
-  border: 1px solid rgba(212, 175, 55, 0.35);
-}
-
-.ptlrct-message-portrait__image {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  object-position: center top;
-}
+.ptlrct-messages{--r:#c8102e;--rd:#990d25;--g:#d4af37;--ink:#222;--mut:#5c5a57;background:#faf7f2;color:var(--ink);font-family:var(--font-body,Arial,sans-serif)}
+.ptlrct-messages :is(h1,h2,h3,blockquote){font-family:var(--font-display,Georgia,serif)}
+.ptlrct-messages-hero{background:linear-gradient(135deg,var(--rd),var(--r));text-align:center;padding:72px 20px 88px;border-bottom:4px solid var(--g)}
+.ptlrct-messages .ptlrct-messages-hero :is(h1,p){color:#fff;max-width:720px;margin:0 auto 14px}
+.ptlrct-messages-hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15}
+.ptlrct-messages .ptlrct-messages-hero .ptlrct-eyebrow{color:#ffe7a3;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;font-weight:700}
+.ptlrct-message-block{padding:24px 20px}
+.ptlrct-message-block__grid{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:44px;align-items:start;max-width:1100px;margin:0 auto;padding:36px;background:#fff;border:1px solid #eee4d6;border-radius:20px;box-shadow:0 14px 40px rgba(80,30,20,.08)}
+.ptlrct-message-portrait{text-align:center}
+.ptlrct-message-portrait__frame{padding:8px;border:2px solid var(--g);border-radius:18px}
+.ptlrct-message-portrait__image{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-radius:12px}
+.ptlrct-messages .ptlrct-message-portrait__role{display:inline-block;margin-top:14px;padding:7px 22px;border-radius:99px;background:var(--r);color:#fff;font-weight:600}
+.ptlrct-message-content blockquote{margin:0 0 20px;padding:0 0 18px;color:var(--rd);font-size:clamp(1.2rem,2.2vw,1.55rem);font-style:italic;line-height:1.5;border-bottom:1px solid #eee4d6}
+.ptlrct-messages .ptlrct-section-title{color:var(--ink);font-size:1.6rem;margin:0 0 10px}
+.ptlrct-message-content p{color:var(--mut);line-height:1.8;margin:0 0 12px}
+.ptlrct-message-content strong{color:var(--ink)}
+.ptlrct-messages .ptlrct-message-signature{color:var(--r);font-weight:700;border-left:3px solid var(--g);padding-left:12px}
+.ptlrct-message-block.is-reversed .ptlrct-message-block__grid{grid-template-columns:minmax(0,1fr) minmax(0,320px)}
+.is-reversed .ptlrct-message-portrait{order:2}
+.ptlrct-messages-values{padding:56px 20px;text-align:center}
+.ptlrct-messages-values__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;max-width:1100px;margin:28px auto 0}
+.ptlrct-messages-value{background:#fff;border:1px solid #eee4d6;border-top:4px solid var(--r);border-radius:16px;padding:26px}
+.ptlrct-messages-value h3{color:var(--rd)}.ptlrct-messages-value p{color:var(--mut);line-height:1.7}
+@media(max-width:800px){.ptlrct-message-block__grid,.ptlrct-message-block.is-reversed .ptlrct-message-block__grid{grid-template-columns:1fr;gap:24px;padding:20px}.is-reversed .ptlrct-message-portrait{order:0}}

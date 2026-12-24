@@ -7,7 +7,7 @@ import Image from "next/image";
 export const metadata = {
   title: "B.Tech at Pt. L.R. College of Technology Faridabad | AICTE Approved Engineering Degree 2026",
   description:
-    "B.Tech admissions open at Pt. L.R. College of Technology (Pt. L.R. College of Technology), Faridabad. AICTE approved 4-year engineering degree in CSE, ECE, ME, CE, EE, AI & ML, IT and Data Science. Modern labs, industry training, strong placements. Serving Faridabad, Ballabgarh, Palwal, Delhi NCR, Gurugram and Noida.",
+    "B.Tech admissions open at Pt. L.R. College of Technology, Faridabad. AICTE approved 4-year engineering degree in CSE, ECE, ME, CE, EE, AI & ML, IT and Data Science. Modern labs, industry training, strong placements. Serving Faridabad, Ballabgarh, Palwal, Delhi NCR, Gurugram and Noida.",
   alternates: {
     canonical: "https://ptlrct.com/academics/btech",
   },
@@ -16,7 +16,7 @@ export const metadata = {
     description:
       "4-year AICTE approved B.Tech program at Pt. L.R. College of Technology, Faridabad. Eight specializations, modern laboratories, and dedicated placement support.",
     url: "https://ptlrct.com/academics/btech",
-    siteName: "Pt. L.R. College of Technology (Pt. L.R. College of Technology)",
+    siteName: "Pt. L.R. College of Technology",
     images: [
       {
         url: "https://ptlrct.com/og/btech-program.jpg",
@@ -264,6 +264,32 @@ export default function BTechPage() {
           </div>
         </section>
 
+        {/* ---------------- B.TECH BRANCHES ---------------- */}
+        <section className="section" aria-labelledby="branches-h">
+          <div className="container">
+            <p className="eyebrow">B.TECH BRANCHES</p>
+            <h2 id="branches-h">Choose your B.Tech branch</h2>
+            <div className="card-grid">
+              {[
+                ["Computer Science Engineering", "cse", "Programming, AI, cloud and cybersecurity."],
+                ["Computer Science & IT (CS/IT)", "cse", "Software, networks and information systems."],
+                ["Mechanical Engineering", "me", "Manufacturing, CAD/CAM and robotics."],
+                ["Civil Engineering", "ce", "Structures, construction and transportation."],
+                ["Electrical Engineering", "ee", "Power systems, machines and renewable energy."],
+                ["Electronics & Communication Engineering", "ece", "Embedded systems, IoT and VLSI."],
+                ["Artificial Intelligence & Machine Learning", "cse", "Machine learning and intelligent systems."],
+                ["Data Science", "cse", "Data analysis, statistics and visualisation."],
+              ].map(([name, slug, text]) => (
+                <a className="card" key={name} href={`/academics/departments/${slug}`} style={{ display: "block", textDecoration: "none", color: "inherit" }}>
+                  <h3>{name}</h3>
+                  <p>{text}</p>
+                  <strong>View department</strong>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* ---------------- KEY HIGHLIGHTS ---------------- */}
         <section className="section section--tint" aria-labelledby="highlights-h">
           <div className="container">
@@ -473,7 +499,7 @@ export default function BTechPage() {
             <div className="link-grid">
               <a href="/academics/btech">B.Tech Programs</a>
               <a href="/academics/departments/me">Mechanical Engineering</a>
-              <a href="/academics/departments/ee">Electronics Engineering</a>
+              <a href="/academics/departments/ee">Electrical Engineering</a>
               <a href="/academics/departments/cse">Computer Science Engineering</a>
               <a href="/academics/departments/applied-science">Applied Science</a>
               <a href="/academics/departments/ce">Civil Engineering</a>

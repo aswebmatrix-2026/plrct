@@ -133,7 +133,7 @@ const faqSchema = {
       name: "Can ECE students pursue M.Tech after graduation?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, graduates can progress to Pt. L.R. College of Technology's M.Tech program or pursue postgraduate study, GATE-based admissions, professional certifications, MBA or Ph.D. research in electronics and communication related fields.",
+        text: "Yes, graduates can pursue postgraduate study, GATE-based admissions, professional certifications, MBA or Ph.D. research in electronics and communication related fields.",
       },
     },
   ],
@@ -501,8 +501,7 @@ export default function ECEPage() {
               <p>
                 Faculty-guided research spans embedded systems, IoT, wireless communication, 5G-related
                 technologies, VLSI and semiconductor research, robotics, AI-enabled hardware and smart
-                communication systems, with publication support for students who want to go further
-                through Pt. L.R. College of Technology's <a href="/academics/mtech">M.Tech program</a>.
+                communication systems, with publication support for students who want to go further.
               </p>
             </div>
             <div>
@@ -648,7 +647,7 @@ export default function ECEPage() {
             <p className="eyebrow">HIGHER EDUCATION OPPORTUNITIES</p>
             <h2 id="higher-ed-h">Beyond the B.Tech</h2>
             <p>
-              Graduates can progress into M.Tech specialisations, an MBA for management-track careers,
+              Graduates can pursue postgraduate study, an MBA for management-track careers,
               or Ph.D. research in electronics and communication related fields. Others pursue GATE
               qualification for postgraduate admissions and PSU recruitment, professional
               certifications in VLSI or embedded systems, or international education opportunities in
@@ -703,7 +702,7 @@ export default function ECEPage() {
             <div className="link-grid">
               <a href="/academics/btech">B.Tech Programs</a>
               <a href="/academics/departments/me">Mechanical Engineering</a>
-              <a href="/academics/departments/ee">Electronics Engineering</a>
+              <a href="/academics/departments/ee">Electrical Engineering</a>
               <a href="/academics/departments/cse">Computer Science Engineering</a>
               <a href="/academics/departments/applied-science">Applied Science</a>
               <a href="/academics/departments/ce">Civil Engineering</a>
@@ -757,7 +756,7 @@ export default function ECEPage() {
               </details>
               <details className="faq-item">
                 <summary>Can students pursue M.Tech after graduation?</summary>
-                <p>Yes, through Pt. L.R. College of Technology's M.Tech program, GATE-based postgraduate admissions, or external research and professional certification pathways.</p>
+                <p>Yes, through GATE-based postgraduate admissions, or external research and professional certification pathways.</p>
               </details>
             </div>
           </div>

@@ -37,14 +37,14 @@ export default function StudentIdCard({
         <Image
           className="id-card__logo"
           src="/images/Pandit-L.R.-College-Logo.png"
-          alt="Pt. L. R. College of Technology Logo"
+          alt="Pt. L.R. College of Technology Logo"
           width={70}
           height={70}
           priority
         />
 
         <div className="id-card__college-name">
-          Pt. L. R. College of Technology
+          Pt. L.R. College of Technology
         </div>
       </div>
 

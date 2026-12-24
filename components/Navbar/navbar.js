@@ -153,18 +153,18 @@ export const ABOUT_MENU = [
 
 export const ACADEMICS_MENU = [
   {
+    group: 'Postgraduate Programs',
+    items: [
+      { title: 'M.Tech Engineering', href: '/academics/mtech', icon: 'research', description: '2-year research-driven postgraduate specialisation' },
+    ],
+  },
+  {
     group: 'Undergraduate Programs',
     items: [
       { title: 'B.Tech Engineering', href: '/academics/btech', icon: 'engineering', description: '4-year flagship engineering degree, 8 departments' },
       { title: 'Diploma Engineering', href: '/academics/diploma', icon: 'diploma', description: '3-year practical diploma with lateral entry to B.Tech' },
        { title: 'BCA', href: '/academics/bca', icon: 'code', description: 'Bachelor of Computer Applications' },
         { title: 'BBA', href: '/academics/bba', icon: 'briefcase', description: 'Bachelor of Business Administration' },
-    ],
-  },
-  {
-    group: 'Postgraduate Programs',
-    items: [
-      { title: 'M.Tech Engineering', href: '/academics/mtech', icon: 'research', description: '2-year research-driven postgraduate specialisation' },
     ],
   },
   {
@@ -184,6 +184,7 @@ export const ACADEMICS_MENU = [
       { title: 'Syllabus', href: '/academics/resources/syllabus', icon: 'doc', description: 'Department-wise semester syllabus' },
       { title: 'Exam Datesheet', href: '/datesheet', icon: 'calendar', description: 'Latest examination date sheets (PDF)' },
       { title: 'Curriculum', href: '/curriculum', icon: 'curriculum', description: 'Outcome-based curriculum structure' },
+      { title: 'Blog', href: '/blog', icon: 'calendar', description: 'News, guidance and campus stories' },
       { title: 'Academic Calendar', href: '/academic-calendar', icon: 'calendar', description: 'Semester dates, holidays & exam schedule' },
       { title: 'Examination Cell', href: '/examination-cell', icon: 'exam', description: 'Exam forms, results & re-evaluation' },
       { title: 'Laboratories', href: '/laboratories', icon: 'lab', description: 'Department laboratories & equipment' },

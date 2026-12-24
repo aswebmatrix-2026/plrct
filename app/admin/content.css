@@ -1,0 +1,12 @@
+.cm{max-width:920px;color:#222;font-family:var(--font-body,Arial,sans-serif)}
+.cm h1{font-size:1.6rem;margin:0 0 14px;padding-bottom:10px;border-bottom:3px solid #d4af37}
+.cm label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 4px}
+.cm :is(input,select,textarea,.ed){width:100%;margin-top:4px;padding:10px 12px;border:1px solid #ddd3c2;border-radius:8px;background:#fff;color:#222;font:inherit;font-weight:400}
+.cm :is(input,select,textarea,.ed):focus{outline:2px solid #c8102e;outline-offset:1px}
+.cm button{padding:8px 14px;margin:3px;border:1px solid #ddd3c2;border-radius:8px;background:#fff;color:#222;font-weight:600;cursor:pointer}
+.cm button:hover{border-color:#c8102e;color:#c8102e}
+.cm button:is(.red,.on){background:#c8102e;border-color:#c8102e;color:#fff}
+.cm .ed{min-height:320px;line-height:1.7}.cm .ed img,.cm .pv img{max-width:100%}
+.cm .row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;margin-top:8px;background:#fff;border:1px solid #eee4d6;border-radius:10px}
+.cm .pv{border:1px solid #eee4d6;border-radius:10px;padding:14px;margin-top:8px;background:#fff}
+.cm .drop{border:2px dashed #d4af37;border-radius:10px;padding:18px;text-align:center;background:#fffcf4}
