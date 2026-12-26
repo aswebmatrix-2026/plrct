@@ -534,11 +534,11 @@ export default function Navbar() {
                 <Icon name="mail" />
                 ptlr.admission@gmail.com
               </a>
-              <span className="plrct-topbar__divider" aria-hidden="true" />
-              <Link href="/admin/login" className="plrct-topbar__item">
+              {/* <span className="plrct-topbar__divider" aria-hidden="true" /> */}
+              {/* <Link href="/admin/login" className="plrct-topbar__item">
                 <Icon name="login" />
                 Faculty Login
-              </Link>
+              </Link> */}
             </div>
           </div>
         </div>

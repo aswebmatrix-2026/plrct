@@ -4,7 +4,7 @@ import { AboutBreadcrumb, AeoBlock, AboutCta, AboutFooterPreview } from '@/compo
 import Reveal from '@/components/about/Reveal';
 import Counter from '@/components/about/Counter';
 import { OVERVIEW_STATS, OVERVIEW_PILLARS, OVERVIEW_TIMELINE, AEO_BLOCKS, SITE } from '@/lib/aboutData';
-
+import Image from 'next/image';
 export const metadata = {
   title: 'About Pt. L.R. College of Technology | Institutional Overview — Pt. L.R. College of Technology, Faridabad',
   description:
@@ -69,20 +69,74 @@ export default function OverviewPage() {
         ]}
       />
 
-      {/* ---- Hero ---- */}
-      <section className="plrct-overview-hero">
-        <div className="plrct-overview-hero__media" aria-hidden="true">
-          <div className="plrct-overview-hero__campus-mark" />
-        </div>
-        <div className="plrct-overview-hero__inner">
-          <p className="plrct-eyebrow" style={{ color: 'var(--plrct-gold-soft)' }}>Institutional Overview</p>
-          <h1>About</h1>
-          <p className="plrct-overview-hero__sub">
-            Excellence in Technical and Professional Education in Faridabad — an AICTE-approved campus
-            in Ballabgarh serving students across Faridabad, Delhi NCR, Ballabgarh, and Palwal.
-          </p>
-        </div>
-      </section>
+      
+{/* ---- Hero ---- */}
+<section className="plrct-overview-hero">
+  <div className="plrct-overview-hero__inner">
+    <p
+      className="plrct-eyebrow"
+      style={{ color: 'var(--plrct-gold-soft)' }}
+    >
+      Institutional Overview
+    </p>
+
+    <h1>About</h1>
+
+    <p className="plrct-overview-hero__sub">
+      About Pt. L.R. College of Technology, Faridabad
+    </p>
+
+    <div className="plrct-overview-hero__description">
+      <p>
+        Established in 2011, Pt. L.R. College of Technology,
+        Faridabad, is a reputed institution committed to providing
+        quality technical and professional education. The college
+        began its academic journey by offering B.Tech. and Diploma
+        programmes in various engineering disciplines, with a vision
+        to develop technically skilled, competent, and industry-ready
+        professionals.
+      </p>
+
+      <p>
+        In 2019, the institution expanded its academic offerings by
+        introducing Bachelor of Business Administration (BBA) and
+        Bachelor of Computer Applications (BCA) programmes to provide
+        students with broader opportunities in management, business
+        administration, and computer applications.
+      </p>
+
+      <p>
+        Since its establishment, Pt. L.R. College of Technology has
+        continuously focused on academic excellence, practical
+        learning, skill development, and overall personality
+        development. The institution aims to prepare students to meet
+        the evolving demands of industry and contribute effectively
+        to society through quality education and professional
+        competence.
+      </p>
+    </div>
+  </div>
+
+  {/* Campus Image */}
+  <div className="plrct-overview-hero-image">
+    <div className="plrct-overview-hero-image__frame">
+      <Image
+        src="/images/college.webp"
+        alt="Pt. L.R. College of Technology campus, Faridabad"
+        width={900}
+        height={650}
+        priority
+        sizes="(max-width: 768px) 100vw, 48vw"
+        className="plrct-overview-hero-image__img"
+      />
+    </div>
+    <div className="plrct-overview-hero-image__caption">
+      <span>ESTABLISHED 2011</span>
+      <span>Pt. L.R. College of Technology</span>
+    </div>
+  </div>
+</section>
+
 
       {/* ---- Stat strip ---- */}
       <section className="plrct-overview-stats">
