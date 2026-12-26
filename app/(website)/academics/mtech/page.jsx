@@ -8,14 +8,14 @@ import Image from "next/image";
 export const metadata = {
   title: "M.Tech Engineering Faridabad | Pt. L.R. College of Technology AICTE Approved Postgraduate College",
   description:
-    "AICTE approved M.Tech admission at Pt. L.R. College of Technology, Faridabad. Postgraduate engineering programs in Computer Science, Mechanical, Electrical and Civil (Structural Engineering) with research labs, faculty-guided thesis work and industry collaboration. Serving Faridabad and Haryana.",
+    "Explore the AICTE-approved M.Tech programme at Pt. L.R. College of Technology, Faridabad, with specializations in Computer Science & Engineering, Civil Engineering (Structural) and Mechanical Engineering. Two-year postgraduate programme with 24 seats in each specialization.",
   alternates: {
     canonical: "https://ptlrct.com/academics/mtech",
   },
   openGraph: {
-    title: "M.Tech Engineering at Pt. L.R. College of Technology Faridabad | AICTE Approved Postgraduate Programs",
+    title: "M.Tech – Master of Technology at Pt. L.R. College of Technology, Faridabad",
     description:
-      "Advanced postgraduate engineering education with research, innovation and industry collaboration at Pt. L.R. College of Technology, Faridabad.",
+      "Two-year AICTE-approved M.Tech programme in CSE, Civil (Structural Engineering) and Mechanical Engineering at Pt. L.R. College of Technology, Faridabad.",
     url: "https://ptlrct.com/academics/mtech",
     siteName: "Pt. L.R. College of Technology (Pt. L.R. College of Technology)",
     images: [
@@ -31,9 +31,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "M.Tech Engineering at Pt. L.R. College of Technology Faridabad | AICTE Approved Postgraduate Programs",
+    title: "M.Tech – Master of Technology at Pt. L.R. College of Technology, Faridabad",
     description:
-      "Advanced postgraduate engineering education with research, innovation and industry collaboration at Pt. L.R. College of Technology, Faridabad.",
+      "Two-year AICTE-approved M.Tech programme in CSE, Civil (Structural Engineering) and Mechanical Engineering at Pt. L.R. College of Technology, Faridabad.",
     images: ["https://ptlrct.com/og/mtech-program.jpg"],
   },
 };
@@ -57,85 +57,69 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is M.Tech at Pt. L.R. College of Technology?",
+      name: "Which M.Tech specializations are offered at Pt. L.R. College of Technology?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "M.Tech at Pt. L.R. College of Technology is a two-year, AICTE approved postgraduate engineering degree in Faridabad focused on advanced coursework, research methodology and a faculty-guided thesis across Computer Science, Mechanical, Electrical and Civil (Structural Engineering) specializations.",
-      },
+        text: "The M.Tech programme offers three specializations: Computer Science & Engineering (CSE), Civil Engineering (Structural Engineering), and Mechanical Engineering."
+      }
     },
     {
       "@type": "Question",
-      name: "Does Pt. L.R. College of Technology offer M.Tech?",
+      name: "What is the duration of the M.Tech programme?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Pt. L.R. College of Technology offers AICTE approved M.Tech programs across four engineering specializations, combining research laboratories, faculty mentorship and industry collaboration for postgraduate engineering study in Faridabad, Haryana.",
-      },
+        text: "The M.Tech programme is two years long and is divided into four semesters."
+      }
     },
     {
       "@type": "Question",
-      name: "What is the eligibility for M.Tech admission at Pt. L.R. College of Technology?",
+      name: "Is the M.Tech programme AICTE approved?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Candidates must hold a B.Tech or equivalent engineering degree in a relevant discipline with the minimum aggregate percentage prescribed by the affiliating university, and admission is typically based on GATE score or the applicable state-level entrance and counseling process.",
-      },
+        text: "The M.Tech programme is AICTE approved."
+      }
     },
     {
       "@type": "Question",
-      name: "Is Pt. L.R. College of Technology's M.Tech program AICTE approved?",
+      name: "How many seats are available in each M.Tech specialization?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Pt. L.R. College of Technology's M.Tech programs are AICTE approved and affiliated with the relevant state technical university, meeting all regulatory requirements for postgraduate engineering education.",
-      },
+        text: "The programme datasheet specifies 24 seats in each specialization."
+      }
     },
     {
       "@type": "Question",
-      name: "What is the duration of the M.Tech program?",
+      name: "What is the eligibility for M.Tech in Computer Science & Engineering?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The M.Tech program at Pt. L.R. College of Technology runs for two years, divided into four semesters, with the later semesters focused heavily on research work and a dissertation.",
-      },
+        text: "Candidates must have a B.Tech degree in Computer Science & Engineering (CSE) or Electronics & Communication Engineering (ECE), with a minimum of 50% marks."
+      }
     },
     {
       "@type": "Question",
-      name: "Which M.Tech specializations does Pt. L.R. College of Technology offer?",
+      name: "What is the eligibility for M.Tech in Civil Engineering (Structural Engineering)?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Pt. L.R. College of Technology offers M.Tech specializations in Computer Science Engineering, Electrical Engineering, Mechanical Engineering and Civil (Structural) Engineering.",
-      },
+        text: "Candidates must have a B.Tech degree in Civil Engineering with a minimum of 50% marks."
+      }
     },
     {
       "@type": "Question",
-      name: "Does the M.Tech program include a thesis or dissertation?",
+      name: "What is the eligibility for M.Tech in Mechanical Engineering?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, every M.Tech student at Pt. L.R. College of Technology completes a faculty-guided dissertation spanning the final two semesters, following a structured research methodology and defended before an academic panel.",
-      },
+        text: "Candidates must have a B.Tech degree in Mechanical Engineering with a minimum of 50% marks."
+      }
     },
     {
       "@type": "Question",
-      name: "What career opportunities are available after M.Tech?",
+      name: "What does the M.Tech programme focus on?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "M.Tech graduates from Pt. L.R. College of Technology can pursue R&D roles in industry, positions in public sector undertakings, academic and teaching careers, or continue into a Ph.D. program for further research specialization.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Does Pt. L.R. College of Technology support Ph.D. pathways after M.Tech?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes, Pt. L.R. College of Technology's research culture and faculty publication support prepare M.Tech graduates well for Ph.D. admission at Pt. L.R. College of Technology or other research universities, building on the dissertation work completed during the program.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Does Pt. L.R. College of Technology provide research laboratories for M.Tech students?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes, M.Tech students at Pt. L.R. College of Technology have access to dedicated research laboratories, an advanced computing lab, and an innovation center supporting faculty-guided research projects and dissertation work.",
-      },
-    },
-  ],
+        text: "The programme develops advanced technical knowledge, research capabilities, analytical skills and professional expertise through specialized engineering concepts, practical applications, projects and research-oriented learning."
+      }
+    }
+  ]
 };
 
 const eduOrgSchema = {
@@ -155,9 +139,9 @@ const eduOrgSchema = {
     "@type": "OfferCatalog",
     name: "M.Tech Specializations",
     itemListElement: [
-      "M.Tech Computer Science Engineering",
+      "M.Tech Computer Science & Engineering",
+      "M.Tech Civil Engineering (Structural Engineering)",
       "M.Tech Mechanical Engineering",
-      "M.Tech Structural Engineering (Civil)",
     ].map((name) => ({ "@type": "Course", name })),
   },
 };
@@ -218,13 +202,13 @@ export default function MTechPage() {
 
             <div className="mtech-hero__content">
               <div className="mtech-hero__text">
-                <p className="eyebrow eyebrow--light">POSTGRADUATE · RESEARCH ENGINEERING</p>
-                <h1>M.Tech Engineering Programs</h1>
+                <p className="eyebrow eyebrow--light">POSTGRADUATE · ENGINEERING</p>
+                <h1>M.Tech – Master of Technology</h1>
                 <p className="mtech-hero__lede" style={{color:"white"}}>
-                  Advanced postgraduate engineering education with research, innovation, industry
-                  collaboration, and specialised technical expertise — built for graduate
-                  engineers across Faridabad and Haryana who want to deepen their discipline
-                  through structured research rather than repeat undergraduate coursework.
+                  Build advanced technical knowledge, research capabilities and professional
+                  expertise through a two-year postgraduate engineering programme. Choose from
+                  Computer Science & Engineering, Civil Engineering (Structural) or Mechanical
+                  Engineering at Pt. L.R. College of Technology, Faridabad.
                 </p>
                 <div className="mtech-hero__cta">
                   <a href="/Admission/admission-process" className="btn btn--primary">
@@ -236,13 +220,14 @@ export default function MTechPage() {
               <aside className="spec-panel" aria-label="M.Tech program specification">
                 <p className="spec-panel__title">PROGRAM DATASHEET</p>
                 <SpecRow k="Degree" v="Master of Technology (M.Tech)" />
-                <SpecRow k="Duration" v="2 Years / 4 Semesters" />
+                <SpecRow k="Duration" v="2 Years (4 Semesters)" />
                 <SpecRow k="Approval" v="AICTE Approved" />
-                <SpecRow k="Intake" v="24 Seats each Specialization" />
-                <SpecRow k="Culmination" v="Faculty-Guided Dissertation" />
-                <SpecRow k="Eligibility" v="B.Tech in Computer Science Engineering (CSE), Mechanical Engineering, or Civil Engineering, or an equivalent relevant engineering qualification." />
+                <SpecRow k="Intake" v="24 Seats in Each Specialization" />
+                <SpecRow k="Specializations" v="CSE, Civil (Structural Engineering) & Mechanical Engineering" />
+                <SpecRow k="Eligibility – CSE" v="B.Tech in CSE / ECE with minimum 50% marks" />
+                <SpecRow k="Eligibility – Civil" v="B.Tech in Civil Engineering with minimum 50% marks" />
+                <SpecRow k="Eligibility – Mechanical" v="B.Tech in Mechanical Engineering with minimum 50% marks" />
                 <SpecRow k="Location" v="Faridabad, Haryana (NCR)" />
-                <SpecRow k="Specialization" v="Computer Science & Engineering,Mechanical Engineering & Civil Engineering (Structural)" />
               </aside>
             </div>
           </div>
@@ -256,29 +241,18 @@ export default function MTechPage() {
         <section className="section" aria-labelledby="overview-h">
           <div className="container">
             <p className="eyebrow">PROGRAM OVERVIEW</p>
-            <h2 id="overview-h">What is M.Tech Engineering at Pt. L.R. College of Technology?</h2>
+            <h2 id="overview-h">About the M.Tech Programme</h2>
             <p>
-              M.Tech at Pt. L.R. College of Technology is a two-year, AICTE approved postgraduate
-              engineering degree designed for graduate engineers who want to move from applying
-              known techniques to developing new ones. Where a B.Tech builds broad engineering
-              competence, the M.Tech program at Pt. L.R. College of Technology narrows focus toward a single discipline —
-              Computer Science, Mechanical, Electrical or Civil (Structural)
-              Engineering — and trains students to conduct independent, faculty-guided research
-              within it.
+              The Master of Technology (M.Tech) is a two-year postgraduate engineering programme
+              designed to develop advanced technical knowledge, research capabilities, analytical
+              skills and professional expertise. The programme focuses on specialized engineering
+              concepts, practical applications, innovation and emerging technologies.
             </p>
             <p>
-              As one of the AICTE approved M.Tech colleges in the Faridabad and greater Haryana
-              region, Pt. L.R. College of Technology structures the program around advanced coursework in the first two
-              semesters, followed by a research methodology component and a substantial
-              dissertation in the final two semesters. This mirrors how postgraduate engineering
-              education works at established research universities, while staying closely
-              connected to the industrial and technology base of Delhi NCR for applied,
-              industry-relevant research questions.
-            </p>
-            <p>
-              Admission to the M.Tech program at Pt. L.R. College of Technology typically follows a GATE score or the
-              applicable state-level postgraduate entrance and counseling process, in keeping with
-              AICTE norms for M.Tech admission in Haryana.
+              The course prepares students for leadership roles in industry, research and
+              development, higher education, consultancy and technical organizations. Students
+              gain in-depth subject knowledge through advanced coursework, laboratory practices,
+              projects and research-oriented learning.
             </p>
           </div>
         </section>
@@ -291,28 +265,28 @@ export default function MTechPage() {
             <div className="card-grid">
               {[
                 {
-                  t: "Dedicated Research Laboratories",
-                  d: "Specialization-specific research labs and an advanced computing lab equipped for postgraduate-level experimentation.",
+                  t: "Advanced Technical Knowledge",
+                  d: "Develop in-depth understanding of specialized engineering concepts and their practical applications."
                 },
                 {
-                  t: "Four M.Tech Specializations",
-                  d: "Computer Science, Electrical, Mechanical and Civil (Structural) Engineering — depth in the discipline that matters to you.",
+                  t: "Three Engineering Specializations",
+                  d: "Choose a focused postgraduate pathway in Computer Science & Engineering, Civil (Structural) Engineering or Mechanical Engineering."
                 },
                 {
-                  t: "Structured Dissertation Process",
-                  d: "A formal research methodology component followed by faculty-guided thesis work, not an unsupervised final-year add-on.",
+                  t: "Research-Oriented Learning",
+                  d: "Build analytical and research capabilities through advanced coursework, projects and research-oriented study."
                 },
                 {
-                  t: "Industry Collaboration",
-                  d: "Research questions and projects shaped in conversation with employers across the Faridabad-Delhi NCR industrial and technology corridor.",
+                  t: "Practical Applications",
+                  d: "Connect engineering principles with laboratory practices, technical problem-solving and real-world applications."
                 },
                 {
-                  t: "Publication Support",
-                  d: "Faculty mentorship toward conference papers and journal publications arising from dissertation work.",
+                  t: "Professional Development",
+                  d: "Strengthen the technical expertise required for industry, consultancy, research and higher education."
                 },
                 {
-                  t: "AICTE Approved Program",
-                  d: "A regulator-approved postgraduate qualification affiliated with the relevant state technical university.",
+                  t: "AICTE Approved Programme",
+                  d: "Pursue a two-year postgraduate engineering programme with an intake of 24 seats in each specialization."
                 },
               ].map((c) => (
                 <div className="card" key={c.t}>
@@ -327,31 +301,118 @@ export default function MTechPage() {
         {/* ---------------- SPECIALIZATIONS ---------------- */}
         <section className="section" aria-labelledby="specializations-h">
           <div className="container">
-            <p className="eyebrow">SPECIALIZATIONS</p>
-            <h2 id="specializations-h">Choose your research discipline</h2>
+            <p className="eyebrow">M.TECH SPECIALIZATIONS</p>
+            <h2 id="specializations-h">Explore the M.Tech Specializations</h2>
             <div className="dept-grid">
               <article className="dept-card">
-                <h3>Computer Science Engineering</h3>
+                <h3>1. M.Tech in Computer Science &amp; Engineering (CSE)</h3>
                 <p>
-                  An M.Tech in Computer Science at Pt. L.R. College of Technology for students in Faridabad pursuing
-                  advanced research in algorithms, machine learning, data systems or network
-                  security, supported by an advanced computing lab.
+                  The M.Tech in Computer Science &amp; Engineering is a postgraduate programme
+                  designed to provide advanced knowledge of computing technologies, software
+                  development, artificial intelligence and modern computing systems. It focuses
+                  on developing expertise in advanced programming, data science, machine learning,
+                  cloud computing, cybersecurity and research methodologies.
                 </p>
+                <h4>Key Areas of Study</h4>
+                <ul>
+                  <li>Artificial Intelligence and Machine Learning</li>
+                  <li>Data Science and Big Data Analytics</li>
+                  <li>Cloud Computing and Distributed Systems</li>
+                  <li>Cybersecurity and Network Security</li>
+                  <li>Advanced Algorithms and Data Structures</li>
+                  <li>Database Management Systems</li>
+                  <li>Software Engineering and Research</li>
+                </ul>
+                <h4>Career Opportunities</h4>
+                <ul>
+                  <li>Software Engineer</li>
+                  <li>AI and Machine Learning Engineer</li>
+                  <li>Data Scientist</li>
+                  <li>Cybersecurity Specialist</li>
+                  <li>Cloud Solutions Architect</li>
+                  <li>Research Scientist</li>
+                  <li>Assistant Professor / Lecturer</li>
+                  <li>IT Project Manager</li>
+                </ul>
+                <p><strong>Eligibility:</strong> B.Tech in Computer Science &amp; Engineering (CSE)
+                  or Electronics &amp; Communication Engineering (ECE) with a minimum of 50% marks.</p>
               </article>
+
               <article className="dept-card">
-                <h3>Mechanical Engineering</h3>
+                <h3>2. M.Tech in Civil Engineering (Structural Engineering)</h3>
                 <p>
-                  An M.Tech Mechanical track in Haryana covering thermal systems, design
-                  optimization and manufacturing research, backed by dedicated research
-                  workshops.
+                  The M.Tech in Civil Engineering (Structural Engineering) is a specialized
+                  postgraduate programme focused on the advanced analysis, design and construction
+                  of safe, durable and sustainable structures. The programme develops technical
+                  expertise in structural mechanics, earthquake-resistant design, advanced
+                  construction materials and modern structural design techniques.
                 </p>
+                <p>
+                  Students gain knowledge of designing and analysing buildings, bridges, industrial
+                  structures and other infrastructure projects using advanced engineering
+                  principles and software tools.
+                </p>
+                <h4>Key Areas of Study</h4>
+                <ul>
+                  <li>Advanced Structural Analysis</li>
+                  <li>Structural Design of RCC and Steel Structures</li>
+                  <li>Earthquake-Resistant Design</li>
+                  <li>Structural Dynamics</li>
+                  <li>Finite Element Analysis</li>
+                  <li>Advanced Concrete Technology</li>
+                  <li>Bridge Engineering</li>
+                  <li>Structural Health Monitoring</li>
+                </ul>
+                <h4>Career Opportunities</h4>
+                <ul>
+                  <li>Structural Design Engineer</li>
+                  <li>Structural Consultant</li>
+                  <li>Civil Project Engineer</li>
+                  <li>Bridge Design Engineer</li>
+                  <li>Construction Project Manager</li>
+                  <li>Quality Control Engineer</li>
+                  <li>Research and Development Engineer</li>
+                  <li>Assistant Professor / Lecturer</li>
+                </ul>
+                <p><strong>Eligibility:</strong> B.Tech in Civil Engineering with a minimum of 50% marks.</p>
               </article>
+
               <article className="dept-card">
-                <h3>Civil Engineering (Structural Engineering)</h3>
+                <h3>3. M.Tech in Mechanical Engineering</h3>
                 <p>
-                  Advanced study and dissertation work in structural engineering, suited to postgraduate civil engineers
-                  across the region.
+                  The M.Tech in Mechanical Engineering is a postgraduate programme designed to
+                  enhance advanced technical knowledge and professional skills in mechanical
+                  systems, manufacturing technologies, thermal engineering, machine design and
+                  industrial automation.
                 </p>
+                <p>
+                  The programme focuses on innovation, research, product development and modern
+                  manufacturing practices. It prepares students to work with advanced machinery,
+                  industrial systems, automation technologies and engineering design applications.
+                </p>
+                <h4>Key Areas of Study</h4>
+                <ul>
+                  <li>Advanced Machine Design</li>
+                  <li>Thermal Engineering and Heat Transfer</li>
+                  <li>Advanced Manufacturing Technology</li>
+                  <li>Robotics and Industrial Automation</li>
+                  <li>Computational Fluid Dynamics (CFD)</li>
+                  <li>CAD/CAM and Product Design</li>
+                  <li>Finite Element Analysis</li>
+                  <li>Industrial Engineering and Optimization</li>
+                </ul>
+                <h4>Career Opportunities</h4>
+                <ul>
+                  <li>Mechanical Design Engineer</li>
+                  <li>Production Engineer</li>
+                  <li>Manufacturing Engineer</li>
+                  <li>Quality Control Engineer</li>
+                  <li>Thermal Engineer</li>
+                  <li>Robotics and Automation Engineer</li>
+                  <li>Research and Development Engineer</li>
+                  <li>Assistant Professor / Lecturer</li>
+                </ul>
+                <p><strong>Eligibility:</strong> B.Tech in Mechanical Engineering with a minimum of 50% marks.</p>
               </article>
             </div>
           </div>
@@ -541,82 +602,43 @@ export default function MTechPage() {
           </div>
         </section>
 
-        {/* ---------------- FAQ (10 QUESTIONS) ---------------- */}
+        {/* ---------------- FAQ ---------------- */}
         <section className="section" aria-labelledby="faq-h">
           <div className="container">
             <p className="eyebrow">FREQUENTLY ASKED QUESTIONS</p>
-            <h2 id="faq-h">M.Tech at Pt. L.R. College of Technology — quick answers</h2>
+            <h2 id="faq-h">M.Tech Programme – Frequently Asked Questions</h2>
             <div className="faq-list">
               <details className="faq-item">
-                <summary>What is M.Tech at Pt. L.R. College of Technology?</summary>
-                <p>
-                  A two-year, AICTE approved postgraduate engineering degree in Faridabad focused
-                  on advanced coursework, research methodology and a faculty-guided dissertation.
-                </p>
+                <summary>Which M.Tech specializations are offered?</summary>
+                <p>The programme offers Computer Science &amp; Engineering (CSE), Civil Engineering (Structural Engineering) and Mechanical Engineering.</p>
               </details>
               <details className="faq-item">
-                <summary>Does Pt. L.R. College of Technology offer M.Tech?</summary>
-                <p>
-                  Yes, across four specializations: Computer Science, Electrical, Mechanical
-                  and Civil (Structural) Engineering.
-                </p>
+                <summary>What is the duration of the M.Tech programme?</summary>
+                <p>The programme is 2 years long and is divided into 4 semesters.</p>
               </details>
               <details className="faq-item">
-                <summary>What is the eligibility for M.Tech admission?</summary>
-                <p>
-                  A B.Tech or equivalent engineering degree in a relevant discipline, with
-                  admission typically based on GATE score or the applicable state entrance and
-                  counseling process.
-                </p>
+                <summary>Is the M.Tech programme AICTE approved?</summary>
+                <p>Yes, the M.Tech programme is AICTE approved.</p>
               </details>
               <details className="faq-item">
-                <summary>Is the M.Tech program AICTE approved?</summary>
-                <p>
-                  Yes. Pt. L.R. College of Technology's M.Tech programs are AICTE approved and affiliated with the relevant
-                  state technical university.
-                </p>
+                <summary>How many seats are available in each specialization?</summary>
+                <p>There are 24 seats in each specialization, as stated in the programme datasheet.</p>
               </details>
               <details className="faq-item">
-                <summary>How long does the M.Tech program take?</summary>
-                <p>
-                  Two years, divided into four semesters, with the final two semesters focused on
-                  dissertation work.
-                </p>
+                <summary>What is the eligibility for M.Tech CSE?</summary>
+                <p>B.Tech in Computer Science &amp; Engineering (CSE) or Electronics &amp; Communication Engineering (ECE) with a minimum of 50% marks.</p>
               </details>
               <details className="faq-item">
-                <summary>Which M.Tech specializations are available?</summary>
-                <p>
-                  Computer Science, Electrical, Mechanical and Civil (Structural)
-                  Engineering.
-                </p>
+                <summary>What is the eligibility for M.Tech Civil (Structural Engineering)?</summary>
+                <p>B.Tech in Civil Engineering with a minimum of 50% marks.</p>
               </details>
               <details className="faq-item">
-                <summary>Does the program include a thesis?</summary>
-                <p>
-                  Yes, every student completes a faculty-guided dissertation defended before an
-                  academic panel in the final semester.
-                </p>
+                <summary>What is the eligibility for M.Tech Mechanical Engineering?</summary>
+                <p>B.Tech in Mechanical Engineering with a minimum of 50% marks.</p>
               </details>
               <details className="faq-item">
-                <summary>What careers follow an M.Tech?</summary>
-                <p>
-                  R&amp;D roles in industry, PSU technical positions, academic teaching careers,
-                  or progression into a Ph.D. program.
-                </p>
-              </details>
-              <details className="faq-item">
-                <summary>Does Pt. L.R. College of Technology support Ph.D. pathways after M.Tech?</summary>
-                <p>
-                  Yes, the dissertation-focused training and faculty research culture prepare
-                  graduates well for doctoral admission at Pt. L.R. College of Technology or other universities.
-                </p>
-              </details>
-              <details className="faq-item">
-                <summary>Are research laboratories available for M.Tech students?</summary>
-                <p>
-                  Yes, including specialization-specific research labs, an advanced computing lab
-                  and a dedicated innovation center.
-                </p>
+                <summary>What does the M.Tech programme focus on?</summary>
+                <p>The programme focuses on advanced technical knowledge, research capabilities, analytical skills, specialized engineering concepts, practical applications, innovation and emerging technologies.</p>
               </details>
             </div>
           </div>
@@ -631,7 +653,7 @@ export default function MTechPage() {
               <p className="eyebrow eyebrow--light">ADMISSIONS OPEN</p>
               <h2>Begin your postgraduate research journey at Pt. L.R. College of Technology</h2>
               <p>
-                Seats for the upcoming academic year are limited across all four M.Tech
+                Seats for the upcoming academic year are limited across all three M.Tech
                 specializations. Enquire now or download the prospectus to learn more.
               </p>
             </div>

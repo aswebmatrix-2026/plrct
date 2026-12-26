@@ -249,7 +249,7 @@ export default function Home() {
               <div><dt>Eligibility</dt><dd>10+2 with PCM</dd></div>
             </dl>
             <p>CSE, Mechanical &amp; Civil streams with strong core-engineering demand across NCR industry.</p>
-            <a href="#btech" className="card-link">Learn More &rarr;</a>
+            <a href="/academics/mtech" className="card-link">Learn More &rarr;</a>
           </article>
 
           <article className="program-card">
@@ -260,7 +260,7 @@ export default function Home() {
               <div><dt>Eligibility</dt><dd>10th Pass</dd></div>
             </dl>
             <p>Hands-on technical training with lateral-entry pathway into B.Tech second year.</p>
-            <a href="#diploma" className="card-link">Learn More &rarr;</a>
+            <a href="/academics/diploma" className="card-link">Learn More &rarr;</a>
           </article>
 
           <article className="program-card">
@@ -271,7 +271,7 @@ export default function Home() {
               <div><dt>Eligibility</dt><dd>10+2 Any Stream</dd></div>
             </dl>
             <p>Software development, cloud &amp; data foundations for a career in IT services and product teams.</p>
-            <a href="#bca" className="card-link">Learn More &rarr;</a>
+            <a href="/academics/bca" className="card-link">Learn More &rarr;</a>
           </article>
 
           <article className="program-card">
@@ -282,7 +282,7 @@ export default function Home() {
               <div><dt>Eligibility</dt><dd>10+2 Any Stream</dd></div>
             </dl>
             <p>Management fundamentals with live-project exposure to marketing, finance &amp; operations.</p>
-            <a href="#bba" className="card-link">Learn More &rarr;</a>
+            <a href="/academics/bba" className="card-link">Learn More &rarr;</a>
           </article>
 
           <article className="program-card">
@@ -293,7 +293,7 @@ export default function Home() {
               <div><dt>Eligibility</dt><dd>Bachelor&apos;s Degree</dd></div>
             </dl>
             <p>Industry-mentored specializations built for mid-management roles across NCR.</p>
-            <a href="#mba" className="card-link">Learn More &rarr;</a>
+            <a href="https://ptlrcm.com/" className="card-link">Learn More &rarr;</a>
           </article>
 
           <article className="program-card">
@@ -304,7 +304,7 @@ export default function Home() {
               <div><dt>Eligibility</dt><dd>10+2 with PCB/PCM</dd></div>
             </dl>
             <p>Pharmaceutical sciences with hospital &amp; industry internship placement.</p>
-            <a href="#pharmacy" className="card-link">Learn More &rarr;</a>
+            <a href="https://www.ptlrcp.com/" className="card-link">Learn More &rarr;</a>
           </article>
         </div>
       </section>
