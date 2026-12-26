@@ -207,7 +207,7 @@ export default function CEPage() {
               <div className="ce-hero__text">
                 <p className="eyebrow eyebrow--light">DEPARTMENT · CIVIL ENGINEERING</p>
                 <h1>Department of Civil Engineering</h1>
-                <p className="ce-hero__lede">
+                <p className="ce-hero__lede" style={{ maxWidth: "40rem", color: "white" }}>
                   Build expertise in structural engineering, construction management,
                   transportation systems, geotechnical engineering, surveying, environmental
                   engineering, and sustainable infrastructure through practical learning,
@@ -215,15 +215,15 @@ export default function CEPage() {
                 </p>
                 <div className="ce-hero__cta">
                   <a href="/contact" className="btn btn--primary">Enquiry Now</a>
-                  <a href="/downloads/Pt. L.R. College of Technology-brochure-ce.pdf" className="btn btn--ghost">Download Brochure</a>
+                  {/* <a href="/downloads/Pt. L.R. College of Technology-brochure-ce.pdf" className="btn btn--ghost">Download Brochure</a> */}
                 </div>
               </div>
 
               <aside className="spec-panel" aria-label="Civil Engineering department specification">
                 <p className="spec-panel__title">DEPARTMENT DATASHEET</p>
-                <SpecRow k="Degree Offered" v="B.Tech (Civil Engineering)" />
-                <SpecRow k="Duration" v="4 Years / 8 Semesters" />
-                <SpecRow k="Approval" v="AICTE Approved" />
+                <SpecRow k="Degree Offered" v="B.Tech (Civil Engineering) & Diploma (Civil Engineering)" />
+                <SpecRow k="Duration" v=" B.Tech(4 Years / 8 Semesters) & Diploma(3 Years / 6 Semesters)" />
+                <SpecRow k="Approval" v="AICTE  & HSBTE Approved" />
                 <SpecRow k="Laboratories" v="6 Dedicated Labs" />
                 <SpecRow k="Focus Areas" v="Structures, Construction, Transportation, Geotech" />
                 <SpecRow k="Location" v="Faridabad, Haryana (NCR)" />

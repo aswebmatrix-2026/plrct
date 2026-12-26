@@ -481,7 +481,7 @@ export default function BcaPage() {
                   PROGRAM · UNDERGRADUATE COMPUTER APPLICATIONS
                 </p>
                 <h1>Bachelor of Computer Applications (BCA) at Pt. L.R. College of Technology, Faridabad</h1>
-                <p className="bca-hero__lede">
+                <p className="bca-hero__lede" style={{color: "white"}}>
                   Every app on your phone, every website you visit and every database behind an
                   online service began as a program written by someone who learned how. The BCA
                   program introduces you to computer applications from the ground up: programming
@@ -494,9 +494,9 @@ export default function BcaPage() {
                   <Link href="/Admission/admission-process" className="bca-btn bca-btn--primary">
                     Apply for BCA
                   </Link>
-                  <a href="#curriculum" className="bca-btn bca-btn--outline-light">
+                  {/* <a href="#curriculum" className="bca-btn bca-btn--outline-light">
                     Explore Curriculum
-                  </a>
+                  </a> */}
                 </div>
               </div>
 

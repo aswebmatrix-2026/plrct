@@ -212,22 +212,22 @@ export default function ECEPage() {
               <div className="ece-hero__text">
                 <p className="eyebrow eyebrow--light">DEPARTMENT · ELECTRONICS &amp; COMMUNICATION</p>
                 <h1>Department of Electronics and Communication Engineering</h1>
-                <p className="ece-hero__lede">
+                <p className="ece-hero__lede" style={{ maxWidth: "40rem", color: "white" }}>
                   Develop expertise in embedded systems, IoT, VLSI, wireless communication, signal
                   processing and semiconductor technologies through practical learning, modern
                   laboratories and industry-oriented education in Faridabad.
                 </p>
                 <div className="ece-hero__cta">
                   <a href="/contact" className="btn btn--primary">Enquiry Now</a>
-                  <a href="/downloads/Pt. L.R. College of Technology-brochure-ece.pdf" className="btn btn--ghost">Download Brochure</a>
+                  {/* <a href="/downloads/Pt. L.R. College of Technology-brochure-ece.pdf" className="btn btn--ghost">Download Brochure</a> */}
                 </div>
               </div>
 
               <aside className="spec-panel" aria-label="ECE department specification">
                 <p className="spec-panel__title">DEPARTMENT DATASHEET</p>
-                <SpecRow k="Degree Offered" v="B.Tech (ECE)" />
-                <SpecRow k="Duration" v="4 Years / 8 Semesters" />
-                <SpecRow k="Approval" v="AICTE Approved" />
+                <SpecRow k="Degree Offered" v="B.Tech (ECE) & Diploma (ECE)" />
+                <SpecRow k="Duration" v=" B.Tech(4 Years / 8 Semesters) & Diploma(3 Years / 6 Semesters)" />
+                <SpecRow k="Approval" v="AICTE  & HSBTE Approved" />
                 <SpecRow k="Laboratories" v="6 Dedicated Labs" />
                 <SpecRow k="Focus Areas" v="Embedded, VLSI, IoT, Comms" />
                 <SpecRow k="Location" v="Faridabad, Haryana (NCR)" />

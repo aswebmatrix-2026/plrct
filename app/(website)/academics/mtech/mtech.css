@@ -198,7 +198,7 @@
 }
 
 .mtech-hero__lede {
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(255, 255, 255, 0.932);
   font-size: 1.05rem;
   max-width: 56ch;
 }
@@ -241,7 +241,7 @@
 }
 .mtech .spec-panel__title {
   font-family: var(--font-heading);
-  font-size: 0.7rem;
+  font-size: 0.85rem;
   letter-spacing: 0.18em;
   color: var(--color-gold);
   margin-bottom: var(--space-2);

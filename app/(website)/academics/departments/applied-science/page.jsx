@@ -209,14 +209,14 @@ export default function AppliedSciencePage() {
               <div className="appsci-hero__text">
                 <p className="eyebrow eyebrow--light">DEPARTMENT · APPLIED SCIENCE</p>
                 <h1>Department of Applied Science</h1>
-                <p className="appsci-hero__lede">
+                <p className="appsci-hero__lede" style={{ maxWidth: "40rem", color: "white" }}>
                   Build a strong foundation in engineering mathematics, physics, chemistry,
                   environmental science, and scientific research through practical laboratory
                   experience, analytical learning, and interdisciplinary academic excellence.
                 </p>
                 <div className="appsci-hero__cta">
                   <a href="/contact" className="btn btn--primary">Enquiry Now</a>
-                  <a href="/downloads/Pt. L.R. College of Technology-brochure-applied-science.pdf" className="btn btn--ghost">Download Brochure</a>
+                  {/* <a href="/downloads/Pt. L.R. College of Technology-brochure-applied-science.pdf" className="btn btn--ghost">Download Brochure</a> */}
                 </div>
               </div>
 

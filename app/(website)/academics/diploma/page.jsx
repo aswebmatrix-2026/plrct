@@ -223,7 +223,7 @@ export default function DiplomaPage() {
               <div className="diploma-hero__text">
                 <p className="eyebrow eyebrow--light">POLYTECHNIC · DIPLOMA ENGINEERING</p>
                 <h1>Diploma Engineering Programs</h1>
-                <p className="diploma-hero__lede">
+                <p className="diploma-hero__lede" style={{color:"white"}}>
                   Practical, industry-oriented diploma education with workshops, laboratories,
                   industrial training, and lateral entry opportunities — built for students across
                   Faridabad, Ballabgarh, Palwal and Haryana who want a hands-on, job-ready
@@ -233,9 +233,9 @@ export default function DiplomaPage() {
                   <a href="/Admission/admission-process" className="btn btn--primary">
                     Enquiry Now
                   </a>
-                  <a href="/downloads/Pt. L.R. College of Technology-prospectus.pdf" className="btn btn--ghost">
+                  {/* <a href="/downloads/Pt. L.R. College of Technology-prospectus.pdf" className="btn btn--ghost">
                     Download Prospectus
-                  </a>
+                  </a> */}
                 </div>
               </div>
 
@@ -246,8 +246,9 @@ export default function DiplomaPage() {
                 <SpecRow k="Approval" v="AICTE Approved" />
                 <SpecRow k="Entry Route" v="After Class 10 (Haryana Counseling)" />
                 <SpecRow k="Progression" v="Lateral Entry to B.Tech, 2nd Year" />
-                <SpecRow k="Branches" v="6 Disciplines" />
+                <SpecRow k="Branches" v="5 Disciplines" />
                 <SpecRow k="Location" v="Faridabad, Haryana (NCR)" />
+                <SpecRow k="Specializations" v="Computer Science & Engineering, Electrical, Mechanical, Civil, Electronics & Communication" />
               </aside>
             </div>
           </div>

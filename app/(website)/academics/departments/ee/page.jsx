@@ -192,7 +192,7 @@ export default function EEPage() {
               <div className="ee-hero__text">
                 <p className="eyebrow eyebrow--light">DEPARTMENT · ELECTRICAL ENGINEERING</p>
                 <h1>Electrical Engineering</h1>
-                <p className="ee-hero__lede">
+                <p className="ee-hero__lede" style={{ maxWidth: "40rem", color: "white" }}>
                   A power-first engineering department in Faridabad building electrical
                   designers, power systems engineers and automation specialists through
                   electrical machines labs, power systems, control systems and renewable
@@ -200,15 +200,15 @@ export default function EEPage() {
                 </p>
                 <div className="ee-hero__cta">
                   <a href="/contact" className="btn btn--primary">Enquiry Now</a>
-                  <a href="/downloads/Pt. L.R. College of Technology-brochure-ee.pdf" className="btn btn--ghost">Download Brochure</a>
+                  {/* <a href="/downloads/Pt. L.R. College of Technology-brochure-ee.pdf" className="btn btn--ghost">Download Brochure</a> */}
                 </div>
               </div>
 
               <aside className="spec-panel" aria-label="EE department specification">
                 <p className="spec-panel__title">DEPARTMENT DATASHEET</p>
-                <SpecRow k="Degree Offered" v="B.Tech (EE)" />
-                <SpecRow k="Duration" v="4 Years / 8 Semesters" />
-                <SpecRow k="Approval" v="AICTE Approved" />
+                <SpecRow k="Degree Offered" v="B.Tech (EE) & Diploma (EE)" />
+                <SpecRow k="Duration" v=" B.Tech(4 Years / 8 Semesters) & Diploma(3 Years / 6 Semesters)" />
+                <SpecRow k="Approval" v="AICTE  & HSBTE Approved" />
                 <SpecRow k="Laboratories" v="5 Dedicated Labs" />
                 <SpecRow k="Focus Areas" v="Power, Machines, Automation, Renewable" />
                 <SpecRow k="Location" v="Faridabad, Haryana (NCR)" />

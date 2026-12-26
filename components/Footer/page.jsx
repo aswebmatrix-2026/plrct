@@ -45,10 +45,10 @@ export default function Footer() {
           <div className="plrf-footer-col">
             <h3 className="plrf-footer-col__title">Our Institutions</h3>
             <ul className="plrf-footer-links">
-              <li><a href="#Pt. L.R. College of Technology">Pt. L.R. College of Technology</a></li>
-              <li><a href="#plrcp">Pt. L.R. College of Pharmacy</a></li>
-              <li><a href="#plrcm">Pt. L.R. College of Management</a></li>
-              <li><a href="#plrsp">Pt. L.R. School of Pharmacy</a></li>
+              <li><a href="https://www.plrct.com/">Pt. L.R. College of Technology</a></li>
+              <li><a href="https://www.ptlrcp.com/">Pt. L.R. College of Pharmacy</a></li>
+              <li><a href="https://ptlrcm.com/">Pt. L.R. College of Management</a></li>
+              <li><a href="https://ptlrsp.org/">Pt. L.R. School of Pharmacy</a></li>
             </ul>
           </div>
 

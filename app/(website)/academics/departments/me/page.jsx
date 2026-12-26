@@ -205,7 +205,7 @@ export default function MEPage() {
               <div className="me-hero__text">
                 <p className="eyebrow eyebrow--light">DEPARTMENT · MECHANICAL ENGINEERING</p>
                 <h1>Mechanical Engineering</h1>
-                <p className="me-hero__lede">
+                <p className="me-hero__lede" style={{ maxWidth: "40rem", color: "white" }}>
                   A design-and-build engineering department in Faridabad shaping mechanical
                   designers, manufacturing engineers and automobile specialists through machine
                   shop practice, thermal engineering, CAD/CAM and robotics coursework, backed by
@@ -213,15 +213,15 @@ export default function MEPage() {
                 </p>
                 <div className="me-hero__cta">
                   <a href="/contact" className="btn btn--primary">Enquiry Now</a>
-                  <a href="/downloads/Pt. L.R. College of Technology-brochure-me.pdf" className="btn btn--ghost">Download Brochure</a>
+                  {/* <a href="/downloads/Pt. L.R. College of Technology-brochure-me.pdf" className="btn btn--ghost">Download Brochure</a> */}
                 </div>
               </div>
 
               <aside className="spec-panel" aria-label="ME department specification">
                 <p className="spec-panel__title">DEPARTMENT DATASHEET</p>
-                <SpecRow k="Degree Offered" v="B.Tech (ME)" />
-                <SpecRow k="Duration" v="4 Years / 8 Semesters" />
-                <SpecRow k="Approval" v="AICTE Approved" />
+                <SpecRow k="Degree Offered" v="B.Tech (ME) & Diploma (ME)" />
+                <SpecRow k="Duration" v=" B.Tech(4 Years / 8 Semesters) & Diploma(3 Years / 6 Semesters)" />
+                <SpecRow k="Approval" v="AICTE  & HSBTE Approved" />
                 <SpecRow k="Laboratories" v="5 Dedicated Labs" />
                 <SpecRow k="Focus Areas" v="Thermal, Manufacturing, CAD/CAM, Robotics" />
                 <SpecRow k="Location" v="Faridabad, Haryana (NCR)" />

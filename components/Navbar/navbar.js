@@ -1,14 +1,14 @@
 'use client';
 
 import { useEffect, useRef, useState, useCallback } from 'react';
+import { usePathname } from 'next/navigation';
 
-
-export function useStickyScroll(threshold = 24) {
+/* ---------- Sticky Scroll ---------- */
+export function useStickyScroll(threshold = 10) {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
     let ticking = false;
-
     const handleScroll = () => {
       if (!ticking) {
         window.requestAnimationFrame(() => {
@@ -27,9 +27,10 @@ export function useStickyScroll(threshold = 24) {
   return scrolled;
 }
 
+/* ---------- Outside Click ---------- */
 export function useOutsideClick(ref, onOutside, active = true) {
   useEffect(() => {
-    if (!active) return undefined;
+    if (!active) return;
 
     function handlePointerDown(event) {
       if (ref.current && !ref.current.contains(event.target)) {
@@ -46,9 +47,10 @@ export function useOutsideClick(ref, onOutside, active = true) {
   }, [ref, onOutside, active]);
 }
 
+/* ---------- Escape Key ---------- */
 export function useEscapeKey(onEscape, active = true) {
   useEffect(() => {
-    if (!active) return undefined;
+    if (!active) return;
 
     function handleKeyDown(event) {
       if (event.key === 'Escape') onEscape(event);
@@ -59,9 +61,10 @@ export function useEscapeKey(onEscape, active = true) {
   }, [onEscape, active]);
 }
 
+/* ---------- Lock Body Scroll ---------- */
 export function useLockBodyScroll(locked) {
   useEffect(() => {
-    if (!locked) return undefined;
+    if (!locked) return;
     const original = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     return () => {
@@ -70,6 +73,7 @@ export function useLockBodyScroll(locked) {
   }, [locked]);
 }
 
+/* ---------- Active Link ---------- */
 export function useActiveLink(pathname, navItems) {
   const [activeHref, setActiveHref] = useState('/');
 
@@ -84,73 +88,87 @@ export function useActiveLink(pathname, navItems) {
   return activeHref;
 }
 
-export function useDropdownMenu(closeDelay = 150) {
+/* ---------- Dropdown Menu ---------- */
+export function useDropdownMenu(closeDelay = 200) {
   const [open, setOpen] = useState(false);
   const timerRef = useRef(null);
+  const pathname = usePathname();
+
+  const clearTimer = useCallback(() => {
+    if (timerRef.current) {
+      clearTimeout(timerRef.current);
+      timerRef.current = null;
+    }
+  }, []);
 
   const openMenu = useCallback(() => {
-    if (timerRef.current) clearTimeout(timerRef.current);
+    clearTimer();
     setOpen(true);
-  }, []);
+  }, [clearTimer]);
 
   const closeMenu = useCallback(() => {
+    clearTimer();
     timerRef.current = setTimeout(() => setOpen(false), closeDelay);
-  }, [closeDelay]);
+  }, [clearTimer, closeDelay]);
 
   const closeMenuImmediately = useCallback(() => {
-    if (timerRef.current) clearTimeout(timerRef.current);
+    clearTimer();
     setOpen(false);
-  }, []);
+  }, [clearTimer]);
 
   const toggleMenu = useCallback(() => {
+    clearTimer();
     setOpen((prev) => !prev);
-  }, []);
+  }, [clearTimer]);
 
+  // Page badalte hi menu band
   useEffect(() => {
-    return () => {
-      if (timerRef.current) clearTimeout(timerRef.current);
-    };
-  }, []);
+    closeMenuImmediately();
+  }, [pathname, closeMenuImmediately]);
+
+  // Dropdown ke link par click karte hi menu band
+  useEffect(() => {
+    if (!open) return;
+
+    function handleLinkClick(event) {
+      if (event.target.closest?.('.plrct-mega a')) {
+        closeMenuImmediately();
+        document.activeElement?.blur();
+      }
+    }
+
+    document.addEventListener('click', handleLinkClick);
+    return () => document.removeEventListener('click', handleLinkClick);
+  }, [open, closeMenuImmediately]);
+
+  useEffect(() => clearTimer, [clearTimer]);
 
   return { open, openMenu, closeMenu, closeMenuImmediately, toggleMenu };
 }
 
-/* -------------------------------------------------------------------------
- * About mega-menu data — UNCHANGED
- * ---------------------------------------------------------------------- */
+/* ---------- Desktop Navigation Close ---------- */
+export function useDesktopNavigationClose() {
+  const [activeMenu, setActiveMenu] = useState(null);
+  const closeAllMenus = useCallback(() => setActiveMenu(null), []);
+  const openMenu = useCallback((menuName) => setActiveMenu(menuName), []);
+  const toggleMenu = useCallback((menuName) => {
+    setActiveMenu((prev) => (prev === menuName ? null : menuName));
+  }, []);
+  const handleNavigationClick = useCallback(() => setActiveMenu(null), []);
+
+  return { activeMenu, openMenu, toggleMenu, closeAllMenus, handleNavigationClick };
+}
+
+/* ---------- About Mega Menu ---------- */
 export const ABOUT_MENU = [
-  {
-    title: 'Overview',
-    href: '/About/overview',
-    icon: 'overview',
-    description: 'Institutional overview, academic pillars, and growth timeline',
-  },
-  {
-    title: 'Infrastructure',
-    href: '/About/infrastructure',
-    icon: 'infrastructure',
-    description: 'Smart classrooms, labs, library, hostel, and campus facilities',
-  },
-  {
-    title: 'Messages',
-    href: '/About/messages',
-    icon: 'messages',
-    description: 'Leadership messages from the Chairman, Director, and Principal',
-  },
-  {
-    title: 'Affiliations',
-    href: '/About/affiliations',
-    icon: 'affiliations',
-    description: 'AICTE, PCI, and university approvals and recognition',
-  },
-  {
-    title: 'Vision & Mission',
-    href: '/About/vision-mission',
-    icon: 'vision',
-    description: 'Our vision, six-point mission, core values, and roadmap',
-  },
+  { title: 'Overview', href: '/About/overview', icon: 'overview', description: 'Institutional overview, academic pillars, and growth timeline' },
+  { title: 'Infrastructure', href: '/About/infrastructure', icon: 'infrastructure', description: 'Smart classrooms, labs, library, hostel, and campus facilities' },
+  { title: 'Messages', href: '/About/messages', icon: 'messages', description: 'Leadership messages from the Chairman, Director, and Principal' },
+  { title: 'Affiliations', href: '/About/affiliations', icon: 'affiliations', description: 'AICTE, PCI, and university approvals and recognition' },
+  { title: 'Vision & Mission', href: '/About/vision-mission', icon: 'vision', description: 'Our vision, six-point mission, core values, and roadmap' },
 ];
 
+/* ---------- Academics Mega Menu ---------- */
 export const ACADEMICS_MENU = [
   {
     group: 'Postgraduate Programs',
@@ -163,8 +181,8 @@ export const ACADEMICS_MENU = [
     items: [
       { title: 'B.Tech Engineering', href: '/academics/btech', icon: 'engineering', description: '4-year flagship engineering degree, 8 departments' },
       { title: 'Diploma Engineering', href: '/academics/diploma', icon: 'diploma', description: '3-year practical diploma with lateral entry to B.Tech' },
-       { title: 'BCA', href: '/academics/bca', icon: 'code', description: 'Bachelor of Computer Applications' },
-        { title: 'BBA', href: '/academics/bba', icon: 'briefcase', description: 'Bachelor of Business Administration' },
+      { title: 'BCA', href: '/academics/bca', icon: 'code', description: 'Bachelor of Computer Applications' },
+      { title: 'BBA', href: '/academics/bba', icon: 'briefcase', description: 'Bachelor of Business Administration' },
     ],
   },
   {
@@ -176,7 +194,7 @@ export const ACADEMICS_MENU = [
       { title: 'Civil Engineering', href: '/academics/departments/ce', icon: 'building', description: 'Structures, construction & transportation' },
       { title: 'Electronics & Communication Engineering', href: '/academics/departments/ece', icon: 'chip', description: 'Embedded systems, IoT & VLSI' },
       { title: 'Applied Science', href: '/academics/departments/applied-science', icon: 'ai', description: 'Applied Science' },
-   ],
+    ],
   },
   {
     group: 'Academic Resources',
@@ -194,63 +212,31 @@ export const ACADEMICS_MENU = [
   },
 ];
 
-
+/* ---------- Courses ---------- */
 export const COURSES_MENU = [
- 
   { title: 'MBA', href: '/academics', icon: 'chart', description: 'Postgraduate management program' },
   { title: 'Pharmacy', href: '/academics', icon: 'pharmacy', description: 'D.Pharm & B.Pharm — AICTE/PCI approved' },
 ];
 
+/* ---------- Admissions ---------- */
 export const ADMISSIONS_MENU = [
   { title: 'Admission Process', href: '/Admission/admission-process', icon: 'flow', description: 'Step-by-step guide from enquiry to enrolment' },
   { title: 'Eligibility', href: '/Admission/eligibility', icon: 'check', description: 'Program-wise eligibility criteria' },
   { title: 'Scholarships', href: '/Admission/scholarships', icon: 'award', description: 'Merit and need-based scholarship schemes' },
   { title: 'Download Prospectus', href: '#', icon: 'download', description: 'Full Pt. L.R. College of Technology prospectus, PDF format' },
- 
 ];
 
-/* -------------------------------------------------------------------------
- * IQAC (NAAC) dropdown menu
- * ---------------------------------------------------------------------- */
+/* ---------- IQAC ---------- */
 export const IQAC = [
-  {
-    title: 'About IQAC',
-    href: '/IQAC(NAAC)/about-iqac',
-    icon: 'edit',
-    description: 'What IQAC is, and why the college established it',
-  },
-  {
-    title: 'Executive Summary',
-    href: '/IQAC(NAAC)/executive-summary',
-    icon: 'doc',
-    description: 'A summary of IQAC activities and outcomes',
-  },
-  {
-    title: 'Profile of the College NAAC 2A',
-    href: '/IQAC(NAAC)/Profile/naac2A',
-    icon: 'overview',
-    description: 'Institutional profile submitted for NAAC assessment',
-  },
-  {
-    title: 'Profile of the College NAAC 2B',
-    href: '/IQAC(NAAC)/Profile/naac2b',
-    icon: 'overview',
-    description: 'Institutional profile submitted for NAAC assessment',
-  },
-  {
-    title: 'Activity Report/Form',
-    href: '/IQAC(NAAC)/report',
-    icon: 'flow',
-    description: 'IQAC activity reports and downloadable forms',
-  },
-  {
-    title: 'Notice',
-    href: '/IQAC(NAAC)/notice',
-    icon: 'calendar',
-    description: 'Latest IQAC notices and circulars',
-  },
+  { title: 'About IQAC', href: '/IQAC(NAAC)/about-iqac', icon: 'edit', description: 'What IQAC is, and why the college established it' },
+  { title: 'Executive Summary', href: '/IQAC(NAAC)/executive-summary', icon: 'doc', description: 'A summary of IQAC activities and outcomes' },
+  { title: 'Profile of the College NAAC 2A', href: '/IQAC(NAAC)/Profile/naac2A', icon: 'overview', description: 'Institutional profile submitted for NAAC assessment' },
+  { title: 'Profile of the College NAAC 2B', href: '/IQAC(NAAC)/Profile/naac2b', icon: 'overview', description: 'Institutional profile submitted for NAAC assessment' },
+  { title: 'Activity Report/Form', href: '/IQAC(NAAC)/report', icon: 'flow', description: 'IQAC activity reports and downloadable forms' },
+  { title: 'Notice', href: '/IQAC(NAAC)/notice', icon: 'calendar', description: 'Latest IQAC notices and circulars' },
 ];
 
+/* ---------- Main Navigation ---------- */
 export const NAV_ITEMS = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/About/overview', mega: 'about' },

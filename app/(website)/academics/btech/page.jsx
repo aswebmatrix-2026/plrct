@@ -200,7 +200,7 @@ export default function BTechPage() {
               <div className="btech-hero__text">
                 <p className="eyebrow">PROGRAM · UNDERGRADUATE ENGINEERING</p>
                 <h1>B.Tech at Pt. L.R. College of Technology, Faridabad</h1>
-                <p className="btech-hero__lede">
+                <p className="btech-hero__lede" style={{color:"white"}}>
                   A four-year, AICTE approved Bachelor of Technology program built for students
                   across Faridabad, Ballabgarh, Palwal and Delhi NCR who want a rigorous
                   engineering foundation, hands-on laboratory exposure, and a direct bridge into
@@ -221,9 +221,9 @@ export default function BTechPage() {
                 <SpecRow k="Degree" v="Bachelor of Technology (B.Tech)" />
                 <SpecRow k="Duration" v="4 Years / 8 Semesters" />
                 <SpecRow k="Approval" v="AICTE Approved" />
-                <SpecRow k="Intake Route" v="JEE Main / State Counseling" />
+                <SpecRow k="Intake" v="60 Seats in Each Specialization" />
                 <SpecRow k="Lateral Entry" v="Direct 2nd Year for Diploma Holders" />
-                <SpecRow k="Specializations" v="8 Branches" />
+                <SpecRow k="Specializations" v="Computer Science Engineering, Mechanical Engineering, Electrical Engineering, Civil Engineering,Electronics and Communication Engineering,Computer Science and Information Technology" />
                 <SpecRow k="Location" v="Faridabad, Haryana (NCR)" />
               </aside>
             </div>
@@ -277,8 +277,6 @@ export default function BTechPage() {
                 ["Civil Engineering", "ce", "Structures, construction and transportation."],
                 ["Electrical Engineering", "ee", "Power systems, machines and renewable energy."],
                 ["Electronics & Communication Engineering", "ece", "Embedded systems, IoT and VLSI."],
-                ["Artificial Intelligence & Machine Learning", "cse", "Machine learning and intelligent systems."],
-                ["Data Science", "cse", "Data analysis, statistics and visualisation."],
               ].map(([name, slug, text]) => (
                 <a className="card" key={name} href={`/academics/departments/${slug}`} style={{ display: "block", textDecoration: "none", color: "inherit" }}>
                   <h3>{name}</h3>

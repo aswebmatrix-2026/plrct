@@ -494,7 +494,7 @@ export default function BBAPage() {
               <div className="bba-hero__text">
                 <p className="bba-eyebrow bba-eyebrow--light">PROGRAM · UNDERGRADUATE BUSINESS MANAGEMENT</p>
                 <h1>Bachelor of Business Administration (BBA) at Pt. L.R. College of Technology, Faridabad</h1>
-                <p className="bba-hero__lede">
+                <p className="bba-hero__lede" style={{ maxWidth: "40rem", color: "white" }}>
                   Every organisation, from a neighbourhood workshop to a multinational, depends on
                   people who can read a market, manage a team, understand the numbers and explain
                   a decision clearly. The BBA builds those abilities step by step: business
@@ -505,7 +505,7 @@ export default function BBAPage() {
                 </p>
                 <div className="bba-hero__cta">
                   <a href={LINKS.apply} className="bba-btn bba-btn--primary">Apply for BBA</a>
-                  <a href="#curriculum" className="bba-btn bba-btn--ghost">Explore Curriculum</a>
+                  {/* <a href="#curriculum" className="bba-btn bba-btn--ghost">Explore Curriculum</a> */}
                 </div>
               </div>
 

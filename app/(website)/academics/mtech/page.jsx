@@ -156,7 +156,6 @@ const eduOrgSchema = {
     name: "M.Tech Specializations",
     itemListElement: [
       "M.Tech Computer Science Engineering",
-      "M.Tech Electrical Engineering",
       "M.Tech Mechanical Engineering",
       "M.Tech Structural Engineering (Civil)",
     ].map((name) => ({ "@type": "Course", name })),
@@ -221,7 +220,7 @@ export default function MTechPage() {
               <div className="mtech-hero__text">
                 <p className="eyebrow eyebrow--light">POSTGRADUATE · RESEARCH ENGINEERING</p>
                 <h1>M.Tech Engineering Programs</h1>
-                <p className="mtech-hero__lede">
+                <p className="mtech-hero__lede" style={{color:"white"}}>
                   Advanced postgraduate engineering education with research, innovation, industry
                   collaboration, and specialised technical expertise — built for graduate
                   engineers across Faridabad and Haryana who want to deepen their discipline
@@ -231,9 +230,6 @@ export default function MTechPage() {
                   <a href="/Admission/admission-process" className="btn btn--primary">
                     Enquire Now
                   </a>
-                  <a href="/downloads/Pt. L.R. College of Technology-prospectus.pdf" className="btn btn--ghost">
-                    Download Prospectus
-                  </a>
                 </div>
               </div>
 
@@ -242,10 +238,11 @@ export default function MTechPage() {
                 <SpecRow k="Degree" v="Master of Technology (M.Tech)" />
                 <SpecRow k="Duration" v="2 Years / 4 Semesters" />
                 <SpecRow k="Approval" v="AICTE Approved" />
-                <SpecRow k="Entry Route" v="GATE / State Entrance & Counseling" />
+                <SpecRow k="Intake" v="24 Seats each Specialization" />
                 <SpecRow k="Culmination" v="Faculty-Guided Dissertation" />
-                <SpecRow k="Specializations" v="5 Branches" />
+                <SpecRow k="Eligibility" v="B.Tech in Computer Science Engineering (CSE), Mechanical Engineering, or Civil Engineering, or an equivalent relevant engineering qualification." />
                 <SpecRow k="Location" v="Faridabad, Haryana (NCR)" />
+                <SpecRow k="Specialization" v="Computer Science & Engineering,Mechanical Engineering & Civil Engineering (Structural)" />
               </aside>
             </div>
           </div>
@@ -339,13 +336,6 @@ export default function MTechPage() {
                   An M.Tech in Computer Science at Pt. L.R. College of Technology for students in Faridabad pursuing
                   advanced research in algorithms, machine learning, data systems or network
                   security, supported by an advanced computing lab.
-                </p>
-              </article>
-              <article className="dept-card">
-                <h3>Electrical Engineering</h3>
-                <p>
-                  Postgraduate research in power systems, control engineering and electrical
-                  machines, building on a full B.Tech-level electrical foundation.
                 </p>
               </article>
               <article className="dept-card">
