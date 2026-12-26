@@ -220,10 +220,9 @@ export default function MTechPage() {
               <aside className="spec-panel" aria-label="M.Tech program specification">
                 <p className="spec-panel__title">PROGRAM DATASHEET</p>
                 <SpecRow k="Degree" v="Master of Technology (M.Tech)" />
-                <SpecRow k="Duration" v="2 Years (4 Semesters)" />
+                <SpecRow k="Duration" v="2 Years" />
                 <SpecRow k="Approval" v="AICTE Approved" />
                 <SpecRow k="Intake" v="24 Seats in Each Specialization" />
-                <SpecRow k="Specializations" v="CSE, Civil (Structural Engineering) & Mechanical Engineering" />
                 <SpecRow k="Eligibility – CSE" v="B.Tech in CSE / ECE with minimum 50% marks" />
                 <SpecRow k="Eligibility – Civil" v="B.Tech in Civil Engineering with minimum 50% marks" />
                 <SpecRow k="Eligibility – Mechanical" v="B.Tech in Mechanical Engineering with minimum 50% marks" />
@@ -257,47 +256,7 @@ export default function MTechPage() {
           </div>
         </section>
 
-        {/* ---------------- WHY CHOOSE ---------------- */}
-        <section className="section section--tint" aria-labelledby="why-h">
-          <div className="container">
-            <p className="eyebrow">WHY CHOOSE M.TECH AT Pt. L.R. College of Technology</p>
-            <h2 id="why-h">A postgraduate program built around research, not repetition</h2>
-            <div className="card-grid">
-              {[
-                {
-                  t: "Advanced Technical Knowledge",
-                  d: "Develop in-depth understanding of specialized engineering concepts and their practical applications."
-                },
-                {
-                  t: "Three Engineering Specializations",
-                  d: "Choose a focused postgraduate pathway in Computer Science & Engineering, Civil (Structural) Engineering or Mechanical Engineering."
-                },
-                {
-                  t: "Research-Oriented Learning",
-                  d: "Build analytical and research capabilities through advanced coursework, projects and research-oriented study."
-                },
-                {
-                  t: "Practical Applications",
-                  d: "Connect engineering principles with laboratory practices, technical problem-solving and real-world applications."
-                },
-                {
-                  t: "Professional Development",
-                  d: "Strengthen the technical expertise required for industry, consultancy, research and higher education."
-                },
-                {
-                  t: "AICTE Approved Programme",
-                  d: "Pursue a two-year postgraduate engineering programme with an intake of 24 seats in each specialization."
-                },
-              ].map((c) => (
-                <div className="card" key={c.t}>
-                  <h3>{c.t}</h3>
-                  <p>{c.d}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
+     
         {/* ---------------- SPECIALIZATIONS ---------------- */}
         <section className="section" aria-labelledby="specializations-h">
           <div className="container">
@@ -417,6 +376,48 @@ export default function MTechPage() {
             </div>
           </div>
         </section>
+
+           {/* ---------------- WHY CHOOSE ---------------- */}
+        <section className="section section--tint" aria-labelledby="why-h">
+          <div className="container">
+            <p className="eyebrow">WHY CHOOSE M.TECH AT Pt. L.R. College of Technology</p>
+            <h2 id="why-h">A postgraduate program built around research, not repetition</h2>
+            <div className="card-grid">
+              {[
+                {
+                  t: "Advanced Technical Knowledge",
+                  d: "Develop in-depth understanding of specialized engineering concepts and their practical applications."
+                },
+                {
+                  t: "Three Engineering Specializations",
+                  d: "Choose a focused postgraduate pathway in Computer Science & Engineering, Civil (Structural) Engineering or Mechanical Engineering."
+                },
+                {
+                  t: "Research-Oriented Learning",
+                  d: "Build analytical and research capabilities through advanced coursework, projects and research-oriented study."
+                },
+                {
+                  t: "Practical Applications",
+                  d: "Connect engineering principles with laboratory practices, technical problem-solving and real-world applications."
+                },
+                {
+                  t: "Professional Development",
+                  d: "Strengthen the technical expertise required for industry, consultancy, research and higher education."
+                },
+                {
+                  t: "AICTE Approved Programme",
+                  d: "Pursue a two-year postgraduate engineering programme with an intake of 24 seats in each specialization."
+                },
+              ].map((c) => (
+                <div className="card" key={c.t}>
+                  <h3>{c.t}</h3>
+                  <p>{c.d}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
 
         {/* ---------------- ADVANCED CURRICULUM & RESEARCH METHODOLOGY ---------------- */}
         <section className="section section--tint" aria-labelledby="curriculum-h">
